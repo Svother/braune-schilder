@@ -11,6 +11,7 @@ Interaktive Deutschlandkarte der touristischen Unterrichtungstafeln (braune Schi
 - Popup: Tafeltext, Autobahn, Kilometer, Richtung, Erklärtext (gekürzte Wikipedia-Einleitung), Link zur Sehenswürdigkeit, Link "In Google Maps öffnen".
 - Filter nach Kategorie, Autobahn und "nur UNESCO-Welterbe".
 - Mobil gut bedienbar (Marker-Clustering).
+- Kartenausschnitt auf Deutschland begrenzt.
 - Hosting über GitHub Pages, kein Server.
 
 ## Struktur
@@ -29,6 +30,7 @@ data/report.md                  Qualitätsbericht des letzten Datenlaufs
 2. **Schildstandort:** Die Listen enthalten keine Koordinaten, nur Kilometer und Fahrtrichtung. Die Kilometer folgen der amtlichen Betriebskilometrierung, die an Landesgrenzen springt. Stützpunkte sind deshalb die OSM-Kilometersteine (`highway=milestone`, `distance=*`), die dieselbe Zählung tragen. `scripts/locate.py` interpoliert zwischen zwei Steinen (bei großen Lücken entlang der Autobahngeometrie), wählt bei doppelten Kilometerwerten per Viterbi-Pfadsuche die zur Listenreihenfolge passende Variante und zählt am Ende erfasster Abschnitte vom letzten Stein weiter.
 3. **Zielstandort, Kategorie, Website:** Wikidata über den in der Liste verlinkten Artikel.
 4. **Erklärtext:** Einleitung des verlinkten Wikipedia-Artikels, gekürzt auf 2-3 Sätze.
+5. **Foto:** Hauptbild des verlinkten Wikipedia-Artikels (`pageimages`), nur mit Urheber und Lizenz aus den Commons-Metadaten, keine SVG-Dateien. Bilder werden von upload.wikimedia.org eingebunden, nicht ins Repo kopiert.
 
 Jede Tafel speichert `coord_source` und `coord_accuracy` (`interpoliert` bei Steinlücke bis 3 km, sonst `grob`, oder `keine`). Wikidata-Zielkoordinaten werden **nie** als Schildstandort verwendet.
 
@@ -42,7 +44,7 @@ Jede Tafel speichert `coord_source` und `coord_accuracy` (`interpoliert` bei Ste
 - Texte auf der Seite auf Deutsch, mit Umlauten. Keine Geviertstriche.
 - Python: nur Standardbibliothek plus `requests`. Skripte sind wiederholbar und schreiben nur nach `data/`.
 - Quellenangaben für Wikipedia (CC BY-SA 4.0) und OpenStreetMap (ODbL) müssen auf der Seite sichtbar sein.
-- Keine Schilderbilder mit unklarer Lizenz.
+- Keine Bilder mit unklarer Lizenz. Jedes Foto zeigt Urheber und Lizenz.
 - Der Repo-Eigentümer ist GitHub-Einsteiger: Jeden Schritt kurz erklären (was technisch passiert, wie man es früher ohne KI gemacht hätte).
 
 ## Vorgehen

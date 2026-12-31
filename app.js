@@ -81,6 +81,7 @@
       zeilen.push('<p class="hinweis">Standort ungefähr berechnet, Abweichung von einigen Kilometern möglich.</p>');
     }
     if (z) {
+      zeilen.push(bildHtml(z));
       if (z.erklaerung) {
         zeilen.push(`<p class="erklaerung">${esc(z.erklaerung)}</p>`);
         zeilen.push(`<p class="quelle">Text: <a href="${esc(z.wikipedia)}" target="_blank" rel="noopener">Wikipedia, „${esc(z.artikel)}“</a>, CC BY-SA 4.0</p>`);
@@ -97,9 +98,19 @@
     return zeilen.join("");
   }
 
+  function bildHtml(z) {
+    const b = z.bild;
+    if (!b) return "";
+    const lizenz = b.lizenz_url
+      ? `<a href="${esc(b.lizenz_url)}" target="_blank" rel="noopener">${esc(b.lizenz)}</a>`
+      : esc(b.lizenz);
+    return `<figure class="foto"><img src="${esc(b.url)}" alt="${esc(z.artikel)}" loading="lazy">` +
+      `<figcaption>Foto: <a href="${esc(b.seite)}" target="_blank" rel="noopener">${esc(b.urheber || "Wikimedia Commons")}</a>, ${lizenz}</figcaption></figure>`;
+  }
+
   function zielPopup(z, tafeln) {
     const autobahnen = [...new Set(tafeln.map((t) => t.autobahn))].join(", ");
-    return `<p><strong>${esc(z.artikel)}</strong></p>` +
+    return `<p><strong>${esc(z.artikel)}</strong></p>` + bildHtml(z) +
       (z.erklaerung ? `<p class="erklaerung">${esc(z.erklaerung)}</p>` : "") +
       `<p class="meta">Beworben auf ${tafeln.length} Schild${tafeln.length === 1 ? "" : "ern"} an der ${esc(autobahnen)}</p>` +
       `<div class="links"><a href="${esc(z.wikipedia)}" target="_blank" rel="noopener">Wikipedia</a>` +
