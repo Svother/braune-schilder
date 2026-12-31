@@ -14,7 +14,8 @@
    "Große Kreisstadt in Baden-Württemberg"
   ],
   "website": "https://www.aalen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Abtei Neresheim": {
   "artikel": "Abtei Neresheim",
@@ -29,7 +30,14 @@
    "Non-Profit-Organisation"
   ],
   "website": "http://www.abtei-neresheim.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Abtei_Neresheim_005.jpg/500px-Abtei_Neresheim_005.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Wolkenkratzer",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Abtei_Neresheim_005.jpg"
+  }
  },
  "Aller": {
   "artikel": "Aller",
@@ -41,7 +49,14 @@
    "Fluss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Aller_in_Blumlage_%28Celle%29_IMG_2472.jpg/500px-Aller_in_Blumlage_%28Celle%29_IMG_2472.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "losch",
+   "lizenz": "Attribution",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Aller_in_Blumlage_(Celle)_IMG_2472.jpg"
+  }
  },
  "Allgäuer Hochalpen": {
   "artikel": "Allgäuer Hochalpen",
@@ -54,7 +69,14 @@
    "Schutzgebiet in Natur- oder Landschaftsschutz"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nsg_allgaeuer_hochalpen.jpg/500px-Nsg_allgaeuer_hochalpen.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Clemenspool",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Nsg_allgaeuer_hochalpen.jpg"
+  }
  },
  "Alpspitz (Allgäuer Alpen)": {
   "artikel": "Alpspitz (Allgäuer Alpen)",
@@ -67,7 +89,14 @@
    "Eintausender"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Alpspitz.JPG/500px-Alpspitz.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Kauk0r",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Alpspitz.JPG"
+  }
  },
  "Alte Synagoge Erfurt": {
   "artikel": "Alte Synagoge (Erfurt)",
@@ -79,7 +108,14 @@
    "Synagoge"
   ],
   "website": "http://juedisches-leben.erfurt.de/jl/de/mittelalter/alte_synagoge/index.html",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Alte_Synagoge_Erfurt.JPG/500px-Alte_Synagoge_Erfurt.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Michael Sander",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Alte_Synagoge_Erfurt.JPG"
+  }
  },
  "Altusried": {
   "artikel": "Altusried",
@@ -91,7 +127,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.altusried.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Arnstadt": {
   "artikel": "Arnstadt",
@@ -105,7 +142,8 @@
    "Kreisstadt"
   ],
   "website": "https://www.arnstadt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Augustinerkloster (Erfurt)": {
   "artikel": "Augustinerkloster Erfurt",
@@ -119,7 +157,14 @@
    "religiöse Gemeinschaft"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Augustinerkirche_Erfurt.jpg/500px-Augustinerkirche_Erfurt.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lukas Götz",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Augustinerkirche_Erfurt.jpg"
+  }
  },
  "Bad Bocklet": {
   "artikel": "Bad Bocklet",
@@ -133,7 +178,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.badbocklet.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Brückenau": {
   "artikel": "Bad Brückenau",
@@ -146,7 +192,8 @@
    "Heilbad"
   ],
   "website": "https://www.bad-brueckenau.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Frankenhausen": {
   "artikel": "Bad Frankenhausen/Kyffhäuser",
@@ -159,7 +206,8 @@
    "Heilbad"
   ],
   "website": "https://bad-frankenhausen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Gandersheim": {
   "artikel": "Bad Gandersheim",
@@ -173,7 +221,14 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.bad-gandersheim.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wappen_Bad_Gandersheim.png/500px-Wappen_Bad_Gandersheim.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Adolf Matthias Hildebrandt",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Wappen_Bad_Gandersheim.png"
+  }
  },
  "Bad Grönenbach": {
   "artikel": "Bad Grönenbach",
@@ -187,7 +242,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.bad-groenenbach.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Hersfeld": {
   "artikel": "Bad Hersfeld",
@@ -202,7 +258,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.bad-hersfeld.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Hersfelder Festspiele": {
   "artikel": "Bad Hersfelder Festspiele",
@@ -216,7 +273,14 @@
    "Freilichttheater"
   ],
   "website": "https://www.bad-hersfelder-festspiele.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Festspiele_buehne_hersfeld.jpg/500px-Festspiele_buehne_hersfeld.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "2micha",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Festspiele_buehne_hersfeld.jpg"
+  }
  },
  "Bad Hindelang": {
   "artikel": "Bad Hindelang",
@@ -230,7 +294,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "http://marktgemeinde.badhindelang.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Kissingen": {
   "artikel": "Bad Kissingen",
@@ -246,7 +311,8 @@
    "UNESCO-Welterbe"
   ],
   "website": "https://www.badkissingen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Königshofen": {
   "artikel": "Bad Königshofen im Grabfeld",
@@ -259,7 +325,8 @@
    "Heilbad"
   ],
   "website": "http://www.badkoenigshofen.de/stadt/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Langensalza": {
   "artikel": "Bad Langensalza",
@@ -272,7 +339,8 @@
    "Heilbad"
   ],
   "website": "https://badlangensalza.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Neustadt an der Saale": {
   "artikel": "Bad Neustadt an der Saale",
@@ -286,7 +354,8 @@
    "Heilbad"
   ],
   "website": "http://www.bad-neustadt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Salzdetfurth": {
   "artikel": "Bad Salzdetfurth",
@@ -300,7 +369,8 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.bad-salzdetfurth.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bad Windsheim": {
   "artikel": "Bad Windsheim",
@@ -313,7 +383,8 @@
    "Heilbad"
   ],
   "website": "https://www.bad-windsheim.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Bauernkriegspanorama": {
   "artikel": "Bauernkriegspanorama",
@@ -326,7 +397,14 @@
    "Kunstmuseum"
   ],
   "website": "http://www.panorama-museum.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bauernkriegspanorama.JPG/500px-Bauernkriegspanorama.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Martin Zeise",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Bauernkriegspanorama.JPG"
+  }
  },
  "Bergpark Wilhelmshöhe": {
   "artikel": "Bergpark Wilhelmshöhe",
@@ -341,7 +419,14 @@
    "Kulturerbestätte"
   ],
   "website": "https://www.heritage-kassel.de/standorte/bergpark-wilhelmshoeh",
-  "unesco": true
+  "unesco": true,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/18-09-20-Kassel-DJI_0101.jpg/500px-18-09-20-Kassel-DJI_0101.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Ralf Roletschek",
+   "lizenz": "GFDL 1.2",
+   "lizenz_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "seite": "https://commons.wikimedia.org/wiki/File:18-09-20-Kassel-DJI_0101.jpg"
+  }
  },
  "Biosphärenreservat Rhön": {
   "artikel": "Biosphärenreservat Rhön",
@@ -354,7 +439,14 @@
    "Biosphärenreservat"
   ],
   "website": "http://biosphaerenreservat-rhoen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Karte_Biosph%C3%A4renreservat_Rh%C3%B6n.png/500px-Karte_Biosph%C3%A4renreservat_Rh%C3%B6n.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Biosph%C3%A4renreservat_Rh%C3%B6n.png"
+  }
  },
  "Biosphärenreservat Thüringer Wald": {
   "artikel": "Biosphärenreservat Thüringer Wald",
@@ -367,7 +459,14 @@
    "Biosphärenreservat"
   ],
   "website": "https://www.biosphaerenreservat-thueringerwald.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Karte_Biosph%C3%A4renreservat_Vessertal.png/500px-Karte_Biosph%C3%A4renreservat_Vessertal.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Biosph%C3%A4renreservat_Vessertal.png"
+  }
  },
  "Brenztopf": {
   "artikel": "Brenztopf",
@@ -379,7 +478,14 @@
    "Quelle"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Brenztopf_3.jpg/500px-Brenztopf_3.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Freak-Line-Community",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Brenztopf_3.jpg"
+  }
  },
  "Burg Colmberg": {
   "artikel": "Burg Colmberg",
@@ -391,7 +497,14 @@
    "Burg"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Burg_Colmberg_2.jpg/500px-Burg_Colmberg_2.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Rainer Lippert → Bearbeitete Version: Steffen Schmitz (Carschten)",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Burg_Colmberg_2.jpg"
+  }
  },
  "Burg Falkenstein (Pfronten)": {
   "artikel": "Burg Falkenstein (Pfronten)",
@@ -403,7 +516,14 @@
    "Burg"
   ],
   "website": "http://www.hdbg.de/burgen/burgen_suche-burgen_detail.php?id=brn-0004",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Burg_Falkenstein_Pfronten_10.jpg/500px-Burg_Falkenstein_Pfronten_10.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Dark Avenger",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Burg_Falkenstein_Pfronten_10.jpg"
+  }
  },
  "Burg Hardenberg (Nörten-Hardenberg)": {
   "artikel": "Burg Hardenberg (Nörten-Hardenberg)",
@@ -415,7 +535,14 @@
    "Burgruine"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Stronghold_Noerten-Hardenberg_2b.jpg/500px-Stronghold_Noerten-Hardenberg_2b.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Stronghold_Noerten-Hardenberg_2b.jpg"
+  }
  },
  "Burg Hohenfreyberg": {
   "artikel": "Burg Hohenfreyberg",
@@ -428,7 +555,14 @@
    "Archäologische Stätte"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Burg-Hohenfreyberg-JR-E-4677-4679-2020-06-25.jpg/500px-Burg-Hohenfreyberg-JR-E-4677-4679-2020-06-25.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Johannes Robalotoff",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Burg-Hohenfreyberg-JR-E-4677-4679-2020-06-25.jpg"
+  }
  },
  "Burg Katzenstein (Dischingen)": {
   "artikel": "Burg Katzenstein (Dischingen)",
@@ -440,7 +574,14 @@
    "Burg"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Burg_Katzenstein_140707.jpg/500px-Burg_Katzenstein_140707.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Bernd Haynold",
+   "lizenz": "CC BY 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:Burg_Katzenstein_140707.jpg"
+  }
  },
  "Burg Neuenstein (Saasen)": {
   "artikel": "Burg Neuenstein (Saasen)",
@@ -452,7 +593,14 @@
    "Burg"
   ],
   "website": "http://www.schlossneuenstein.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Burg_neuenstein_bergfried.jpg/500px-Burg_neuenstein_bergfried.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "2micha",
+   "lizenz": "GPL",
+   "lizenz_url": "http://www.gnu.org/licenses/gpl.html",
+   "seite": "https://commons.wikimedia.org/wiki/File:Burg_neuenstein_bergfried.jpg"
+  }
  },
  "Burg Plesse": {
   "artikel": "Burg Plesse",
@@ -464,7 +612,14 @@
    "Burg"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Burg_Plesse_02.jpg/500px-Burg_Plesse_02.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Jan Stubenitzky (Dehio)",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Burg_Plesse_02.jpg"
+  }
  },
  "Burgbernheim": {
   "artikel": "Burgbernheim",
@@ -476,7 +631,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.burgbernheim.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Büdelsdorf": {
   "artikel": "Büdelsdorf",
@@ -490,7 +646,8 @@
    "Stadtrandkern II. Ordnung"
   ],
   "website": "https://www.buedelsdorf.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Carlshütte (Büdelsdorf)": {
   "artikel": "Carlshütte (Büdelsdorf)",
@@ -503,7 +660,14 @@
    "Fabrik"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Carlsh%C3%BCtte_bei_Rendsburg.jpg/500px-Carlsh%C3%BCtte_bei_Rendsburg.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "E. J. Helms, Druck: Otto Speckter und Karl Niedorf.",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Carlsh%C3%BCtte_bei_Rendsburg.jpg"
+  }
  },
  "Celle": {
   "artikel": "Celle",
@@ -519,7 +683,8 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.celle.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Charlottenhöhle": {
   "artikel": "Charlottenhöhle",
@@ -532,7 +697,14 @@
    "Naturdenkmal in Deutschland"
   ],
   "website": "https://www.hoehlenerlebniswelt.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://upload.wikimedia.org/wikipedia/de/f/f1/Logo_Charlottenhoehle.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "urheber": "unbekannt",
+   "lizenz": "Logo",
+   "lizenz_url": null,
+   "seite": "https://de.wikipedia.org/wiki/Datei:Logo_Charlottenhoehle.jpg"
+  }
  },
  "Crailsheim": {
   "artikel": "Crailsheim",
@@ -545,7 +717,8 @@
    "Große Kreisstadt in Baden-Württemberg"
   ],
   "website": "https://www.crailsheim.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Danewerk": {
   "artikel": "Danewerk",
@@ -558,7 +731,14 @@
    "Wehrmauer"
   ],
   "website": "https://haithabu-danewerk.de/",
-  "unesco": true
+  "unesco": true,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Danewerk_waelle.jpg/500px-Danewerk_waelle.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Willi Kramer",
+   "lizenz": "CC BY-SA 3.0 de",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Danewerk_waelle.jpg"
+  }
  },
  "Deutsches Erdölmuseum": {
   "artikel": "Deutsches Erdölmuseum Wietze",
@@ -570,7 +750,14 @@
    "Freilichtmuseum"
   ],
   "website": "https://www.erdoelmuseum.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Deutsches-Erd%C3%B6lmuseum_7-2023.jpg/500px-Deutsches-Erd%C3%B6lmuseum_7-2023.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Malaparte",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Deutsches-Erd%C3%B6lmuseum_7-2023.jpg"
+  }
  },
  "Deutsches Fastnachtsmuseum": {
   "artikel": "Deutsches Fastnachtmuseum",
@@ -582,7 +769,14 @@
    "Museum"
   ],
   "website": "https://deutsches-fastnachtmuseum.byseum.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Deutsches_Fastnachtsmuseum.jpg/500px-Deutsches_Fastnachtsmuseum.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Settembrini",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Deutsches_Fastnachtsmuseum.jpg"
+  }
  },
  "Deutsches Feuerwehr-Museum": {
   "artikel": "Deutsches Feuerwehr-Museum",
@@ -594,7 +788,14 @@
    "Feuerwehrmuseum"
   ],
   "website": "http://www.dfm-fulda.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Deutsches_Feuerwehrmuseum_Fulda_-_Au%C3%9Fenansicht_vorn.JPG/500px-Deutsches_Feuerwehrmuseum_Fulda_-_Au%C3%9Fenansicht_vorn.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "self-work",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Deutsches_Feuerwehrmuseum_Fulda_-_Au%C3%9Fenansicht_vorn.JPG"
+  }
  },
  "Deutsches Panzermuseum": {
   "artikel": "Deutsches Panzermuseum Munster",
@@ -606,7 +807,14 @@
    "Militärmuseum"
   ],
   "website": "https://daspanzermuseum.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Panzermuseum_Munster_Eingang_2011.jpg/500px-Panzermuseum_Munster_Eingang_2011.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Axel Hindemith",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Panzermuseum_Munster_Eingang_2011.jpg"
+  }
  },
  "Deutsches Panzermuseum Munster": {
   "artikel": "Deutsches Panzermuseum Munster",
@@ -618,7 +826,14 @@
    "Militärmuseum"
   ],
   "website": "https://daspanzermuseum.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Panzermuseum_Munster_Eingang_2011.jpg/500px-Panzermuseum_Munster_Eingang_2011.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Axel Hindemith",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Panzermuseum_Munster_Eingang_2011.jpg"
+  }
  },
  "Dinkelsbühl": {
   "artikel": "Dinkelsbühl",
@@ -631,7 +846,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.dinkelsbuehl.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Documenta": {
   "artikel": "Documenta",
@@ -643,7 +859,14 @@
    "Festival für zeitgenössische Kunst"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Documenta13.jpg/500px-Documenta13.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Cindybeau",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Documenta13.jpg"
+  }
  },
  "Dom und Michaeliskirche in Hildesheim": {
   "artikel": "Dom und Michaeliskirche in Hildesheim",
@@ -657,7 +880,14 @@
    "Kirchengebäude"
   ],
   "website": null,
-  "unesco": true
+  "unesco": true,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hildesheim_Michaeliskirche_03.jpg/500px-Hildesheim_Michaeliskirche_03.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Hoger",
+   "lizenz": "CC BY-SA 3.0 de",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Hildesheim_Michaeliskirche_03.jpg"
+  }
  },
  "Duderstadt": {
   "artikel": "Duderstadt",
@@ -672,7 +902,8 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.duderstadt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Eckernförder Bucht": {
   "artikel": "Eckernförder Bucht",
@@ -685,7 +916,14 @@
    "Fjord"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Eckernf%C3%B6rder_Bucht_F_221_1963.jpg/500px-Eckernf%C3%B6rder_Bucht_F_221_1963.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Holger.Ellgaard",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Eckernf%C3%B6rder_Bucht_F_221_1963.jpg"
+  }
  },
  "Egapark": {
   "artikel": "Egapark",
@@ -697,7 +935,14 @@
    "Park"
   ],
   "website": "https://www.egapark-erfurt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Egapark_Erfurt_Festplatz.jpg/500px-Egapark_Erfurt_Festplatz.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Grimba-Photo",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Egapark_Erfurt_Festplatz.jpg"
+  }
  },
  "Eichenzell": {
   "artikel": "Eichenzell",
@@ -709,7 +954,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.eichenzell.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Einbeck": {
   "artikel": "Einbeck",
@@ -725,7 +971,8 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.einbeck.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Einbecker Brauhaus": {
   "artikel": "Einbecker Brauhaus",
@@ -737,7 +984,14 @@
    "Brauerei"
   ],
   "website": "http://www.einbecker.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Einbecker_Brauhaus_Hoffest.jpg/500px-Einbecker_Brauhaus_Hoffest.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Dr.Hollywood",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Einbecker_Brauhaus_Hoffest.jpg"
+  }
  },
  "Eisenberg (Allgäu)": {
   "artikel": "Eisenberg (Allgäu)",
@@ -749,7 +1003,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.eisenberg-allgaeu.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Ellertshäuser See": {
   "artikel": "Ellertshäuser See",
@@ -761,7 +1016,14 @@
    "Stausee"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ellertsh%C3%A4user_See.jpg/500px-Ellertsh%C3%A4user_See.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Plozessor",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Ellertsh%C3%A4user_See.jpg"
+  }
  },
  "Ellwangen": {
   "artikel": "Ellwangen (Jagst)",
@@ -774,7 +1036,8 @@
    "Große Kreisstadt in Baden-Württemberg"
   ],
   "website": "http://www.ellwangen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Erfurt": {
   "artikel": "Erfurt",
@@ -792,7 +1055,8 @@
    "Landeshauptstadt"
   ],
   "website": "https://www.erfurt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Erfurter Schatz": {
   "artikel": "Jüdischer Schatz von Erfurt",
@@ -806,7 +1070,8 @@
    "Schatz"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Erlebnis-Zoo Hannover": {
   "artikel": "Erlebnis-Zoo Hannover",
@@ -819,7 +1084,14 @@
    "Non-Profit-Organisation"
   ],
   "website": "https://www.zoo-hannover.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Zoo_Hannover_Eingang_ausen.jpg/500px-Zoo_Hannover_Eingang_ausen.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Benutzer:AxelHH",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Zoo_Hannover_Eingang_ausen.jpg"
+  }
  },
  "Erlebnispark Steinau an der Straße": {
   "artikel": "Erlebnispark Steinau an der Straße",
@@ -832,7 +1104,14 @@
    "Erlebnispark"
   ],
   "website": "https://www.erlebnispark-steinau.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sommerrodelbahn_%22Spessart-Flitzer%22_%E2%80%94_Erlebnispark_Steinau_an_der_Stra%C3%9Fe_%E2%80%94_2010.jpg/500px-Sommerrodelbahn_%22Spessart-Flitzer%22_%E2%80%94_Erlebnispark_Steinau_an_der_Stra%C3%9Fe_%E2%80%94_2010.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Erlebnispark Steinau an der Straße GmbH",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Sommerrodelbahn_%22Spessart-Flitzer%22_%E2%80%94_Erlebnispark_Steinau_an_der_Stra%C3%9Fe_%E2%80%94_2010.jpg"
+  }
  },
  "Eselsburger Tal": {
   "artikel": "Eselsburger Tal",
@@ -844,7 +1123,14 @@
    "Naturschutzgebiet"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/170516-02_das_Brenztal_bei_Eselsburg.jpg/500px-170516-02_das_Brenztal_bei_Eselsburg.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "R.kaelcke",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:170516-02_das_Brenztal_bei_Eselsburg.jpg"
+  }
  },
  "Fagus-Werk": {
   "artikel": "Fagus-Werk",
@@ -856,7 +1142,14 @@
    "Fabrik"
   ],
   "website": null,
-  "unesco": true
+  "unesco": true,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Fagus-Werk_zu_Alfeld_an_der_Leine%2C_UNESCO-Welterbe.jpg/500px-Fagus-Werk_zu_Alfeld_an_der_Leine%2C_UNESCO-Welterbe.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Barbara Arand",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Fagus-Werk_zu_Alfeld_an_der_Leine,_UNESCO-Welterbe.jpg"
+  }
  },
  "Festung Marienberg": {
   "artikel": "Festung Marienberg",
@@ -868,7 +1161,14 @@
    "Festung"
   ],
   "website": "https://museum-franken.de/en/visiting/opening-hours.html",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Festung_Marienberg_-_W%C3%BCrzburg_-_2013.jpg/500px-Festung_Marienberg_-_W%C3%BCrzburg_-_2013.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Avda",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Festung_Marienberg_-_W%C3%BCrzburg_-_2013.jpg"
+  }
  },
  "Feuchtwangen": {
   "artikel": "Feuchtwangen",
@@ -881,7 +1181,8 @@
    "Leistungsfähige kreisangehörige Gemeinde"
   ],
   "website": "http://www.feuchtwangen.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Flensburg": {
   "artikel": "Flensburg",
@@ -895,7 +1196,8 @@
    "Oberzentrum"
   ],
   "website": "https://www.flensburg.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Flensburger Förde": {
   "artikel": "Flensburger Förde",
@@ -907,7 +1209,14 @@
    "Fjord"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Aerial_image_of_Flensburg_Firth_%28view_from_the_south%29.jpg/500px-Aerial_image_of_Flensburg_Firth_%28view_from_the_south%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Carsten Steger",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Flensburg_Firth_(view_from_the_south).jpg"
+  }
  },
  "Franken (Region)": {
   "artikel": "Franken (Region)",
@@ -919,7 +1228,8 @@
    "Region"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Franken-Therme": {
   "artikel": "Franken-Therme",
@@ -931,7 +1241,14 @@
    "Thermalbad"
   ],
   "website": "https://franken-therme.net/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Eingang_der_Franken-Therme.jpg/500px-Eingang_der_Franken-Therme.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Andreas Wolf 01",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Eingang_der_Franken-Therme.jpg"
+  }
  },
  "Freilichtmuseum am Kiekeberg": {
   "artikel": "Freilichtmuseum am Kiekeberg",
@@ -944,7 +1261,14 @@
    "Ecomuseum"
   ],
   "website": "https://www.kiekeberg-museum.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Eingangsgeb%C3%A4ude_des_Freilichtmuseums.jpg/500px-Eingangsgeb%C3%A4ude_des_Freilichtmuseums.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "PresseKiekeberg",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Eingangsgeb%C3%A4ude_des_Freilichtmuseums.jpg"
+  }
  },
  "Freilichtspiele Altusried": {
   "artikel": "Freilichtspiele Altusried",
@@ -956,7 +1280,14 @@
    "Veranstaltungsfolge"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Freilichtb%C3%BChne_Altusried_II.jpg/500px-Freilichtb%C3%BChne_Altusried_II.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Robin Müller",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Freilichtb%C3%BChne_Altusried_II.jpg"
+  }
  },
  "Friedrichstadt": {
   "artikel": "Friedrichstadt",
@@ -968,7 +1299,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.friedrichstadt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Fränkische Passionsspiele Sömmersdorf": {
   "artikel": "Fränkische Passionsspiele Sömmersdorf",
@@ -978,7 +1310,14 @@
   "lon": null,
   "ist_ein": [],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg/500px-S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "User:HAH",
+   "lizenz": "CC BY 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:S%C3%B6mmersdorf_Passionsspiele_Buehne.jpg"
+  }
  },
  "Fränkische Saale": {
   "artikel": "Fränkische Saale",
@@ -990,7 +1329,14 @@
    "Fluss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Die_Fr%C3%A4nkische_Saale_westlich_von_Arnshausen_3.jpg/500px-Die_Fr%C3%A4nkische_Saale_westlich_von_Arnshausen_3.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Stephan van Helden",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Die_Fr%C3%A4nkische_Saale_westlich_von_Arnshausen_3.jpg"
+  }
  },
  "Fränkisches Freilandmuseum Bad Windsheim": {
   "artikel": "Fränkisches Freilandmuseum Bad Windsheim",
@@ -1003,7 +1349,14 @@
    "Brauerei"
   ],
   "website": "https://freilandmuseum.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%C3%9Cbersichtsplan%2C_Freilandmuseum_Bad_Windsheim.JPG/500px-%C3%9Cbersichtsplan%2C_Freilandmuseum_Bad_Windsheim.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Rosa-Maria Rinkl",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:%C3%9Cbersichtsplan,_Freilandmuseum_Bad_Windsheim.JPG"
+  }
  },
  "Fränkisches Freilandmuseum Fladungen": {
   "artikel": "Fränkisches Freilandmuseum Fladungen",
@@ -1015,7 +1368,14 @@
    "Freilichtmuseum"
   ],
   "website": "https://freilandmuseum-fladungen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Fladungen_06.jpg/500px-Fladungen_06.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "ErwinMeier",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Fladungen_06.jpg"
+  }
  },
  "Fuggerschloss Babenhausen": {
   "artikel": "Fuggerschloss Babenhausen",
@@ -1028,7 +1388,14 @@
    "königlicher Palast"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fuggerschlo%C3%9F.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "urheber": "Siggi Müller. Serre at de.wikipedia",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Fuggerschlo%C3%9F.jpg"
+  }
  },
  "Fulda": {
   "artikel": "Fulda",
@@ -1042,7 +1409,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.fulda.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Fundplatz Bilzingsleben": {
   "artikel": "Fundplatz Bilzingsleben",
@@ -1054,7 +1422,8 @@
    "Archäologische Stätte"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Föhr": {
   "artikel": "Föhr",
@@ -1066,7 +1435,14 @@
    "Insel"
   ],
   "website": "http://www.foehr.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/F%C3%B6hr_satellite_view.jpeg/500px-F%C3%B6hr_satellite_view.jpeg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "European Space Agency",
+   "lizenz": "Attribution",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:F%C3%B6hr_satellite_view.jpeg"
+  }
  },
  "Füssen": {
   "artikel": "Füssen",
@@ -1080,7 +1456,8 @@
    "Kneippheilbad"
   ],
   "website": "https://www.stadt-fuessen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Galluskirche (Brenz an der Brenz)": {
   "artikel": "Galluskirche (Brenz an der Brenz)",
@@ -1092,7 +1469,14 @@
    "Kirchengebäude"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Sontheim_an_der_Brenz_-_Kirche_St._Gallus.jpg/500px-Sontheim_an_der_Brenz_-_Kirche_St._Gallus.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Franzfoto",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Sontheim_an_der_Brenz_-_Kirche_St._Gallus.jpg"
+  }
  },
  "Gandersheimer Domfestspiele": {
   "artikel": "Gandersheimer Domfestspiele",
@@ -1104,7 +1488,14 @@
    "Theaterfestival"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/de/thumb/a/a1/Gandersheimer_Domfestspiele_gGmbh.jpg/500px-Gandersheimer_Domfestspiele_gGmbh.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Selbst",
+   "lizenz": "Bild-frei",
+   "lizenz_url": null,
+   "seite": "https://de.wikipedia.org/wiki/Datei:Gandersheimer_Domfestspiele_gGmbh.jpg"
+  }
  },
  "Geisa": {
   "artikel": "Geisa",
@@ -1116,7 +1507,14 @@
    "Stadt in Deutschland"
   ],
   "website": "https://stadt-geisa.org/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Wappen_Geisa.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "urheber": "Autor/-in unbekanntUnknown author",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Wappen_Geisa.png"
+  }
  },
  "Geopark Kyffhäuser": {
   "artikel": "Geopark Kyffhäuser",
@@ -1128,7 +1526,14 @@
    "Geopark"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Naturpark_Kyffh%C3%A4user-_Th%C3%BCringen..IMG_7097WI.jpg/500px-Naturpark_Kyffh%C3%A4user-_Th%C3%BCringen..IMG_7097WI.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Kora27",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Naturpark_Kyffh%C3%A4user-_Th%C3%BCringen..IMG_7097WI.jpg"
+  }
  },
  "Georg Elser": {
   "artikel": "Georg Elser",
@@ -1140,7 +1545,14 @@
    "Mensch"
   ],
   "website": "http://georg-elser.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Georg_Elser.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "urheber": "Weißkunig",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Georg_Elser.png"
+  }
  },
  "Georg-August-Universität Göttingen": {
   "artikel": "Georg-August-Universität Göttingen",
@@ -1155,7 +1567,8 @@
    "Volluniversität"
   ],
   "website": "https://www.uni-goettingen.de/en/1.html",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Giengen": {
   "artikel": "Giengen an der Brenz",
@@ -1170,7 +1583,8 @@
    "Unterzentrum"
   ],
   "website": "http://www.giengen.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Gleichberge": {
   "artikel": "Gleichberge",
@@ -1182,7 +1596,8 @@
    "Hügelgruppe"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Goslar": {
   "artikel": "Goslar",
@@ -1198,7 +1613,8 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.goslar.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Göttingen": {
   "artikel": "Göttingen",
@@ -1218,7 +1634,8 @@
    "kreisfreie Stadt in Niedersachsen"
   ],
   "website": "https://www.goettingen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Haithabu": {
   "artikel": "Haithabu",
@@ -1231,7 +1648,14 @@
    "historische Stadt"
   ],
   "website": "http://www.schloss-gottorf.de/haithabu",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Wikingerhaeuser_Haithabu.jpg/500px-Wikingerhaeuser_Haithabu.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Kai-Erik Ballak",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Wikingerhaeuser_Haithabu.jpg"
+  }
  },
  "Hammelburg": {
   "artikel": "Hammelburg",
@@ -1243,7 +1667,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.hammelburg.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Hann. Münden": {
   "artikel": "Hann. Münden",
@@ -1260,7 +1685,14 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.hann.muenden.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/DEU_Hann._Muenden_COA.png/500px-DEU_Hann._Muenden_COA.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "UnbekanntUnknown ; Hann. Münden",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:DEU_Hann._Muenden_COA.png"
+  }
  },
  "Harz (Mittelgebirge)": {
   "artikel": "Harz (Mittelgebirge)",
@@ -1272,7 +1704,14 @@
    "Gebirge"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Harz_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/500px-Harz_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Thoroe",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Harz_-_Deutsche_Mittelgebirge,_Serie_A-de.png"
+  }
  },
  "Haßberge": {
   "artikel": "Haßberge",
@@ -1285,7 +1724,14 @@
    "Höhenzug"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Naturpark_Hassberge_map.png/500px-Naturpark_Hassberge_map.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Periphrastika",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Naturpark_Hassberge_map.png"
+  }
  },
  "Heichelheim": {
   "artikel": "Heichelheim",
@@ -1298,7 +1744,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.am-ettersberg.de/orte/heichelheim/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Heide Park Resort": {
   "artikel": "Heide Park Resort",
@@ -1310,7 +1757,14 @@
    "Vergnügungspark"
   ],
   "website": "https://www.heide-park.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/de/thumb/d/d9/Heide-Park%28fern%29.tif/lossy-page1-500px-Heide-Park%28fern%29.tif.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Benutzer:Tostedt",
+   "lizenz": "CC-by-sa 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://de.wikipedia.org/wiki/Datei:Heide-Park(fern).tif"
+  }
  },
  "Heidecksburg": {
   "artikel": "Heidecksburg",
@@ -1323,7 +1777,14 @@
    "königlicher Palast"
   ],
   "website": "http://www.heidecksburg.de/cms/pages/de/startseite.php",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Heidecksburg.jpg/500px-Heidecksburg.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Johannes Rohr",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Heidecksburg.jpg"
+  }
  },
  "Herbert Gerisch-Stiftung": {
   "artikel": "Herbert Gerisch-Stiftung",
@@ -1337,7 +1798,8 @@
    "Non-Profit-Organisation"
   ],
   "website": "https://www.gerisch-stiftung.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Hessisches Bergland": {
   "artikel": "Hessisches Bergland",
@@ -1349,7 +1811,14 @@
    "Gebirge"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Oligoz%C3%A4n_Pal%C3%A4ogeographie.png/500px-Oligoz%C3%A4n_Pal%C3%A4ogeographie.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Gretarsson",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Oligoz%C3%A4n_Pal%C3%A4ogeographie.png"
+  }
  },
  "Hessisches Kegelspiel": {
   "artikel": "Hessisches Kegelspiel",
@@ -1361,7 +1830,14 @@
    "Hügelgruppe"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hessisches_Kegelspiel_und_Baier_von_der_Raststaette_Rimberg_2021-10-03_%28Elop%29.jpg/500px-Hessisches_Kegelspiel_und_Baier_von_der_Raststaette_Rimberg_2021-10-03_%28Elop%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Elop",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Hessisches_Kegelspiel_und_Baier_von_der_Raststaette_Rimberg_2021-10-03_(Elop).jpg"
+  }
  },
  "Hildesheim": {
   "artikel": "Hildesheim",
@@ -1378,7 +1854,8 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.stadt-hildesheim.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Hochbrücke Rendsburg": {
   "artikel": "Rendsburger Hochbrücke",
@@ -1394,7 +1871,14 @@
    "Eisenbahnbrücke"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Rendsburger_Hochbr%C3%BCcke-msu-0766-.jpg/500px-Rendsburger_Hochbr%C3%BCcke-msu-0766-.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Matthias Süßen",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Rendsburger_Hochbr%C3%BCcke-msu-0766-.jpg"
+  }
  },
  "Hodenhagen": {
   "artikel": "Hodenhagen",
@@ -1407,7 +1891,8 @@
    "Mitgliedsgemeinde"
   ],
   "website": "http://www.hodenhagen.eu",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Homberg (Efze)": {
   "artikel": "Homberg (Efze)",
@@ -1421,7 +1906,8 @@
    "Stadt in Deutschland"
   ],
   "website": "http://www.homberg-efze.eu",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Hrotsvit": {
   "artikel": "Hrotsvit",
@@ -1433,7 +1919,14 @@
    "Mensch"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Roswitha_van_Gandersheim_biedt_keizer_Otto_I_een_exemplaar_van_haar_boek_aan%2C_RP-P-1921-2147.jpg/500px-Roswitha_van_Gandersheim_biedt_keizer_Otto_I_een_exemplaar_van_haar_boek_aan%2C_RP-P-1921-2147.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Rijksmuseum",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Roswitha_van_Gandersheim_biedt_keizer_Otto_I_een_exemplaar_van_haar_boek_aan,_RP-P-1921-2147.jpg"
+  }
  },
  "Härtsfeld": {
   "artikel": "Härtsfeld",
@@ -1445,7 +1938,14 @@
    "Naturraum"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dossinger-Tal.jpg/500px-Dossinger-Tal.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Kreuzschnabel",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Dossinger-Tal.jpg"
+  }
  },
  "Hünfeld": {
   "artikel": "Hünfeld",
@@ -1458,7 +1958,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.huenfeld.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Illertissen": {
   "artikel": "Illertissen",
@@ -1470,7 +1971,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.illertissen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Innerdeutsche Grenze": {
   "artikel": "Innerdeutsche Grenze",
@@ -1482,7 +1984,14 @@
    "internationale Grenze"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Moedlareuth_DDR-Grenzpfosten.jpg/500px-Moedlareuth_DDR-Grenzpfosten.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Andreas Praefcke",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Moedlareuth_DDR-Grenzpfosten.jpg"
+  }
  },
  "Jagst": {
   "artikel": "Jagst",
@@ -1494,7 +2003,14 @@
    "Fluss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jagst_Stromschnelle.JPG/500px-Jagst_Stromschnelle.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Olof Hreiðarsson",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Jagst_Stromschnelle.JPG"
+  }
  },
  "Japanischer Garten (Bad Langensalza)": {
   "artikel": "Japanischer Garten (Bad Langensalza)",
@@ -1506,7 +2022,14 @@
    ""
   ],
   "website": "https://badlangensalza.de/kur-tourismus/entdecken-erleben/sehenswertes/parks-themengaerten/japanischer-garten/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Langensalza%2C_japanischer_Garten%2C_Bild_3.jpg/500px-Bad_Langensalza%2C_japanischer_Garten%2C_Bild_3.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Dguendel",
+   "lizenz": "CC BY 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Bad_Langensalza,_japanischer_Garten,_Bild_3.jpg"
+  }
  },
  "Johann Sebastian Bach": {
   "artikel": "Johann Sebastian Bach",
@@ -1518,7 +2041,14 @@
    "Mensch"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Johann_Sebastian_Bach.png/500px-Johann_Sebastian_Bach.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Elias Gottlob Haußmann",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.png"
+  }
  },
  "Johann-Sebastian-Bach-Kirche (Arnstadt)": {
   "artikel": "Johann-Sebastian-Bach-Kirche (Arnstadt)",
@@ -1530,7 +2060,14 @@
    "Kirchengebäude"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bachkirche_Arnstadt.JPG/500px-Bachkirche_Arnstadt.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Michael Sander",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Bachkirche_Arnstadt.JPG"
+  }
  },
  "Johanniterburg Kühndorf": {
   "artikel": "Johanniterburg Kühndorf",
@@ -1543,7 +2080,14 @@
    "königlicher Palast"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Johanniterburg_Ansicht_von_Nordosten.jpg/500px-Johanniterburg_Ansicht_von_Nordosten.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Sophie von Eichborn",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Johanniterburg_Ansicht_von_Nordosten.jpg"
+  }
  },
  "Jüdisches Museum Rendsburg": {
   "artikel": "Jüdisches Museum Rendsburg",
@@ -1555,7 +2099,14 @@
    "Jüdisches Museum"
   ],
   "website": "https://jmrd.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/GPStest_msu2017-0228.jpg/500px-GPStest_msu2017-0228.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "User:Matthias Süßen",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:GPStest_msu2017-0228.jpg"
+  }
  },
  "Kaltenkirchen": {
   "artikel": "Kaltenkirchen",
@@ -1567,7 +2118,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.kaltenkirchen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Kassel": {
   "artikel": "Kassel",
@@ -1584,7 +2136,8 @@
    "Kreisstadt"
   ],
   "website": "https://www.kassel.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Kempten (Allgäu)": {
   "artikel": "Kempten (Allgäu)",
@@ -1598,7 +2151,8 @@
    "Stadt in Deutschland"
   ],
   "website": "http://www.kempten.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Kickelhahn": {
   "artikel": "Kickelhahn",
@@ -1610,7 +2164,8 @@
    "Berg"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Kirchenburg Ostheim": {
   "artikel": "Kirchenburg Ostheim",
@@ -1622,7 +2177,14 @@
    "Kirchengebäude"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kirchenburg%2C_Gem%C3%A4lde.jpg/500px-Kirchenburg%2C_Gem%C3%A4lde.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Carl Maria Nicolaus Hummel (1821-1907)",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Kirchenburg,_Gem%C3%A4lde.jpg"
+  }
  },
  "Kitzingen": {
   "artikel": "Kitzingen",
@@ -1636,7 +2198,8 @@
    "Kreisstadt"
   ],
   "website": "http://www.kitzingen.info",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Kloster Bildhausen": {
   "artikel": "Kloster Bildhausen",
@@ -1651,7 +2214,14 @@
    "religiöse Gemeinschaft"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bild_Maria_Bildhausen_2011_07.JPG/500px-Bild_Maria_Bildhausen_2011_07.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "A. Köppl",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Bild_Maria_Bildhausen_2011_07.JPG"
+  }
  },
  "Kloster Bonlanden": {
   "artikel": "Kloster Bonlanden",
@@ -1663,7 +2233,14 @@
    "Kloster"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kloster_Bonlanden.jpg/500px-Kloster_Bonlanden.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Richard Mayer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Bonlanden.jpg"
+  }
  },
  "Kloster Bordesholm": {
   "artikel": "Kloster Bordesholm",
@@ -1678,7 +2255,14 @@
    "Backsteinbau"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bordesholm_Klosterkirche_01.jpg/500px-Bordesholm_Klosterkirche_01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Uwe Barghaan",
+   "lizenz": "CC BY 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:Bordesholm_Klosterkirche_01.jpg"
+  }
  },
  "Kloster Buxheim": {
   "artikel": "Kloster Buxheim",
@@ -1691,7 +2275,14 @@
    "religiöse Gemeinschaft"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Reichskartause_Buxheim_coat_of_arms.png/500px-Reichskartause_Buxheim_coat_of_arms.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Demidow",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Reichskartause_Buxheim_coat_of_arms.png"
+  }
  },
  "Kloster Haydau": {
   "artikel": "Kloster Haydau",
@@ -1706,7 +2297,14 @@
    "Jagdschloss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Haydau.jpg/500px-Haydau.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Rainer Wittich",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Haydau.jpg"
+  }
  },
  "Kloster Lamspringe": {
   "artikel": "Kloster Lamspringe",
@@ -1719,7 +2317,14 @@
    "religiöse Gemeinschaft"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Kloster_Lamspringe_Konventfl%C3%BCgel_Abteifl%C3%BCgel_vom_Teich.jpg/500px-Kloster_Lamspringe_Konventfl%C3%BCgel_Abteifl%C3%BCgel_vom_Teich.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Axel Hindemith",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Kloster_Lamspringe_Konventfl%C3%BCgel_Abteifl%C3%BCgel_vom_Teich.jpg"
+  }
  },
  "Kloster Ottobeuren": {
   "artikel": "Kloster Ottobeuren",
@@ -1732,7 +2337,14 @@
    "Kloster"
   ],
   "website": "http://www.abtei-ottobeuren.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Aerial_image_of_the_Ottobeuren_Abbey_%28view_from_the_northwest%29.jpg/500px-Aerial_image_of_the_Ottobeuren_Abbey_%28view_from_the_northwest%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Carsten Steger",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Ottobeuren_Abbey_(view_from_the_northwest).jpg"
+  }
  },
  "Kloster Roggenburg": {
   "artikel": "Kloster Roggenburg",
@@ -1745,7 +2357,14 @@
    "religiöse Gemeinschaft"
   ],
   "website": "http://www.kloster-roggenburg.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Reichsabtei_Roggenburg_coat_of_arms.png/500px-Reichsabtei_Roggenburg_coat_of_arms.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Demidow",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Reichsabtei_Roggenburg_coat_of_arms.png"
+  }
  },
  "Kloster Volkersberg": {
   "artikel": "Kloster Volkersberg",
@@ -1758,7 +2377,14 @@
    "religiöse Gemeinschaft"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1122_-_Kloster_Volkersberg.jpg/500px-Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1122_-_Kloster_Volkersberg.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "© Ra Boe / Wikipedia",
+   "lizenz": "CC BY-SA 3.0 de",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Flug_-Nordholz-Hammelburg_2015_by-RaBoe_1122_-_Kloster_Volkersberg.jpg"
+  }
  },
  "Knüllgebirge": {
   "artikel": "Knüllgebirge",
@@ -1771,7 +2397,14 @@
    "Gebirge"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kn%C3%BCll_vom_Burgholz.jpg/500px-Kn%C3%BCll_vom_Burgholz.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Elop",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Kn%C3%BCll_vom_Burgholz.jpg"
+  }
  },
  "Konrad-Zuse-Museum": {
   "artikel": "Konrad-Zuse-Museum Hünfeld",
@@ -1783,7 +2416,14 @@
    "Computermuseum"
   ],
   "website": "http://www.zuse-museum-huenfeld.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Aussenansicht_Konrad-Zuse-Museum_H%C3%BCnfeld.jpg/500px-Aussenansicht_Konrad-Zuse-Museum_H%C3%BCnfeld.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Konrad-Zuse-Museum",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aussenansicht_Konrad-Zuse-Museum_H%C3%BCnfeld.jpg"
+  }
  },
  "Kreuzberg (Rhön)": {
   "artikel": "Kreuzberg (Rhön)",
@@ -1795,7 +2435,14 @@
    "Berg"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kreuzberg_%28Nordseite%29.jpg/500px-Kreuzberg_%28Nordseite%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Jörg Braukmann",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Kreuzberg_(Nordseite).jpg"
+  }
  },
  "Kreuzgangspiele Feuchtwangen": {
   "artikel": "Kreuzgangspiele Feuchtwangen",
@@ -1808,7 +2455,14 @@
    "Theaterfestival"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kreuzgangb%C3%BChne_Nacht_Leer.JPG/500px-Kreuzgangb%C3%BChne_Nacht_Leer.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Leimonsergaij",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Kreuzgangb%C3%BChne_Nacht_Leer.JPG"
+  }
  },
  "Königsbronn": {
   "artikel": "Königsbronn",
@@ -1820,7 +2474,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.koenigsbronn.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Landesmusikakademie Hessen": {
   "artikel": "Landesmusikakademie Hessen",
@@ -1832,7 +2487,14 @@
    "Musikhochschule"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Schlitz_Schlitz_Schloss_Hallenburg_Landesmusikakademie_f.png/500px-Schlitz_Schlitz_Schloss_Hallenburg_Landesmusikakademie_f.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "UuMUfQ",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Schlitz_Schlitz_Schloss_Hallenburg_Landesmusikakademie_f.png"
+  }
  },
  "Landkreis Hersfeld-Rotenburg": {
   "artikel": "Landkreis Hersfeld-Rotenburg",
@@ -1845,7 +2507,8 @@
    "Optionskommune"
   ],
   "website": "https://www.hef-rof.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Landkreis Oberallgäu": {
   "artikel": "Landkreis Oberallgäu",
@@ -1858,7 +2521,8 @@
    "Optionskommune"
   ],
   "website": "https://www.oberallgaeu.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Landkreis Ostallgäu": {
   "artikel": "Landkreis Ostallgäu",
@@ -1870,7 +2534,8 @@
    "Landkreis in Bayern"
   ],
   "website": "http://www.ostallgaeu.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Landschaftsmuseum Angeln": {
   "artikel": "Landschaftsmuseum Angeln",
@@ -1882,7 +2547,14 @@
    "Museum"
   ],
   "website": "http://www.museum-unewatt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Besucher_beim_Marxenhaus.jpg/500px-Besucher_beim_Marxenhaus.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "KulturstiftungSLFL",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Besucher_beim_Marxenhaus.jpg"
+  }
  },
  "Langenauer Ried": {
   "artikel": "Langenauer Ried",
@@ -1895,7 +2567,14 @@
    "Schutzgebiet in Natur- oder Landschaftsschutz"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/NSG4.053_Langenauer_Ried_3.jpg/500px-NSG4.053_Langenauer_Ried_3.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Murewa",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:NSG4.053_Langenauer_Ried_3.jpg"
+  }
  },
  "Leine (Aller)": {
   "artikel": "Leine (Aller)",
@@ -1907,7 +2586,14 @@
    "Fluss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mittlere_Leine_%28LSG_H_00027%29_-_Leine_beim_Wadebruch_%281%29.jpg/500px-Mittlere_Leine_%28LSG_H_00027%29_-_Leine_beim_Wadebruch_%281%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Ragnar1904",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Mittlere_Leine_(LSG_H_00027)_-_Leine_beim_Wadebruch_(1).jpg"
+  }
  },
  "Limes-Thermen": {
   "artikel": "Limes-Thermen",
@@ -1919,7 +2605,14 @@
    "Thermalbad"
   ],
   "website": "https://www.limes-thermen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Limesthermen_und_Ramada-Hotel.jpg/500px-Limesthermen_und_Ramada-Hotel.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Memorino",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Limesthermen_und_Ramada-Hotel.jpg"
+  }
  },
  "Limeseum Ruffenhofen": {
   "artikel": "Limeseum Ruffenhofen",
@@ -1931,7 +2624,14 @@
    "archäologisches Museum"
   ],
   "website": "https://www.limeseum.de/de/das-museum",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Limeseum_-_Geb%C3%A4ude.jpg/500px-Limeseum_-_Geb%C3%A4ude.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Wolfgang Sauber",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Limeseum_-_Geb%C3%A4ude.jpg"
+  }
  },
  "Limesmuseum Aalen": {
   "artikel": "Limesmuseum Aalen",
@@ -1944,7 +2644,14 @@
    "archäologisches Museum"
   ],
   "website": "https://www.limesmuseum.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/1400_Quadratmeter_gro%C3%9F_ist_das_Limesmuseum_in_Aalen._28.jpg/500px-1400_Quadratmeter_gro%C3%9F_ist_das_Limesmuseum_in_Aalen._28.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Holger Uwe Schmitt",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:1400_Quadratmeter_gro%C3%9F_ist_das_Limesmuseum_in_Aalen._28.jpg"
+  }
  },
  "Lonetal": {
   "artikel": "Lonetal",
@@ -1957,7 +2664,14 @@
    "Geotop"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Lonetal_Lone_04%2B.jpg/500px-Lonetal_Lone_04%2B.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Michael Fiegle",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Lonetal_Lone_04%2B.jpg"
+  }
  },
  "Lüneburger Heide": {
   "artikel": "Lüneburger Heide",
@@ -1969,7 +2683,14 @@
    "Landschaft"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/L%C3%BCneburger_Heide_006.jpg/500px-L%C3%BCneburger_Heide_006.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Nikanos",
+   "lizenz": "CC BY-SA 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:L%C3%BCneburger_Heide_006.jpg"
+  }
  },
  "Mainschleife (Volkach)": {
   "artikel": "Mainschleife (Volkach)",
@@ -1984,7 +2705,14 @@
    "Mäanderdurchbruch"
   ],
   "website": "https://www.lfu.bayern.de/geologie/geotope_schoensten/72",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/151011-170501_Bene-Pano.jpg/500px-151011-170501_Bene-Pano.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "BeneFoto",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:151011-170501_Bene-Pano.jpg"
+  }
  },
  "Mariä Geburt (Witzighausen)": {
   "artikel": "Mariä Geburt (Witzighausen)",
@@ -1996,7 +2724,14 @@
    "Wallfahrtskirche"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Witzighausen_Mariae_Geburt.jpg/500px-Witzighausen_Mariae_Geburt.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "MikeAtari",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Witzighausen_Mariae_Geburt.jpg"
+  }
  },
  "Marktbreit": {
   "artikel": "Marktbreit",
@@ -2008,7 +2743,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.marktbreit.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Meiningen": {
   "artikel": "Meiningen",
@@ -2021,7 +2757,8 @@
    "Kreisstadt"
   ],
   "website": "https://www.meiningen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Mellrichstadt": {
   "artikel": "Mellrichstadt",
@@ -2033,7 +2770,8 @@
    "Stadt in Deutschland"
   ],
   "website": "http://www.mellrichstadt.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Melsungen": {
   "artikel": "Melsungen",
@@ -2047,7 +2785,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.melsungen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Memmingen": {
   "artikel": "Memmingen",
@@ -2061,7 +2800,8 @@
    "kreisfreie Stadt in Bayern"
   ],
   "website": "https://www.memmingen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Michaeliskirche (Rohr)": {
   "artikel": "Michaeliskirche (Rohr)",
@@ -2073,7 +2813,14 @@
    "Kirchengebäude"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rohr%2C_Michaeliskirche-20160529-009.jpg/500px-Rohr%2C_Michaeliskirche-20160529-009.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Tilman2007",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Rohr,_Michaeliskirche-20160529-009.jpg"
+  }
  },
  "Modellbahn Wiehe": {
   "artikel": "Modellbahn Wiehe",
@@ -2085,7 +2832,14 @@
    "Modelleisenbahn"
   ],
   "website": "http://www.modellbahn-wiehe.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Wiehe%2C_Modellbahnanlage%2C_Eisenbahnen_in_der_USA-4.jpg/500px-Wiehe%2C_Modellbahnanlage%2C_Eisenbahnen_in_der_USA-4.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Dguendel",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Wiehe,_Modellbahnanlage,_Eisenbahnen_in_der_USA-4.jpg"
+  }
  },
  "Munster": {
   "artikel": "Munster",
@@ -2098,7 +2852,8 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.munster.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Museum Kunst der Westküste": {
   "artikel": "Museum Kunst der Westküste",
@@ -2110,7 +2865,14 @@
    "Kunstmuseum"
   ],
   "website": "https://www.mkdw.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Eingangsgeb%C3%A4udeMuseumKunstderWestkuesteFoehrMatthiasSuessen650.jpg/500px-Eingangsgeb%C3%A4udeMuseumKunstderWestkuesteFoehrMatthiasSuessen650.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Matthias Süßen",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Eingangsgeb%C3%A4udeMuseumKunstderWestkuesteFoehrMatthiasSuessen650.jpg"
+  }
  },
  "Museum für Franken": {
   "artikel": "Museum für Franken",
@@ -2122,7 +2884,14 @@
    "Kunstmuseum"
   ],
   "website": "https://museum-franken.de/en/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/W%C3%BC_Festung_%281%29.JPG/500px-W%C3%BC_Festung_%281%29.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Warburg",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:W%C3%BC_Festung_(1).JPG"
+  }
  },
  "Münnerstadt": {
   "artikel": "Münnerstadt",
@@ -2134,7 +2903,8 @@
    "Stadt in Deutschland"
   ],
   "website": "http://www.muennerstadt.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Naturpark Aukrug": {
   "artikel": "Naturpark Aukrug",
@@ -2146,7 +2916,14 @@
    "Naturpark in Deutschland"
   ],
   "website": "http://www.naturpark-aukrug.com/startseite.html",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Karte_Naturpark_Aukrug.png/500px-Karte_Naturpark_Aukrug.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Naturpark_Aukrug.png"
+  }
  },
  "Naturpark Frankenhöhe": {
   "artikel": "Naturpark Frankenhöhe",
@@ -2158,7 +2935,14 @@
    "Naturpark in Deutschland"
   ],
   "website": "https://www.naturpark-frankenhoehe.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Karte_Naturpark_Frankenh%C3%B6he.png/500px-Karte_Naturpark_Frankenh%C3%B6he.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Naturpark_Frankenh%C3%B6he.png"
+  }
  },
  "Naturpark Hüttener Berge": {
   "artikel": "Hüttener Berge",
@@ -2170,7 +2954,14 @@
    "Hügelland"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Karte_Naturpark_H%C3%BCttener_Berge.png/500px-Karte_Naturpark_H%C3%BCttener_Berge.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Naturpark_H%C3%BCttener_Berge.png"
+  }
  },
  "Naturpark Kyffhäuser": {
   "artikel": "Naturpark Kyffhäuser",
@@ -2182,7 +2973,14 @@
    "Naturpark in Deutschland"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Karte_Naturpark_Kyffh%C3%A4user.png/500px-Karte_Naturpark_Kyffh%C3%A4user.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Naturpark_Kyffh%C3%A4user.png"
+  }
  },
  "Naturpark Schlei": {
   "artikel": "Naturpark Schlei",
@@ -2194,7 +2992,14 @@
    "Naturpark in Deutschland"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Naturpark_Schlei.png/500px-Naturpark_Schlei.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Naturpark_Schlei.png"
+  }
  },
  "Naturpark Südheide": {
   "artikel": "Naturpark Südheide",
@@ -2206,7 +3011,14 @@
    "Naturpark in Deutschland"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Karte_Naturpark_S%C3%BCdheide.png/500px-Karte_Naturpark_S%C3%BCdheide.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Naturpark_S%C3%BCdheide.png"
+  }
  },
  "Naturpark Thüringer Wald": {
   "artikel": "Naturpark Thüringer Wald",
@@ -2218,7 +3030,14 @@
    "Naturpark in Deutschland"
   ],
   "website": "http://www.naturpark-thueringer-wald.eu/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Karte_Naturpark_Th%C3%BCringer_Wald.png/500px-Karte_Naturpark_Th%C3%BCringer_Wald.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Naturpark_Th%C3%BCringer_Wald.png"
+  }
  },
  "Naturpark Westensee": {
   "artikel": "Naturpark Westensee",
@@ -2230,7 +3049,14 @@
    "Naturpark in Deutschland"
   ],
   "website": "http://www.nwoe.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Karte_Naturpark_Westensee.png/500px-Karte_Naturpark_Westensee.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Lencer",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Naturpark_Westensee.png"
+  }
  },
  "Nesselwang": {
   "artikel": "Nesselwang",
@@ -2243,7 +3069,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.nesselwang.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Neumünster": {
   "artikel": "Neumünster",
@@ -2257,7 +3084,8 @@
    "Oberzentrum"
   ],
   "website": "https://www.neumuenster.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Nindorf am Walde": {
   "artikel": "Nindorf am Walde",
@@ -2270,7 +3098,14 @@
    "Ortsteil"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Wapen_Niend%C3%B6rp.gif?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "urheber": "",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Wapen_Niend%C3%B6rp.gif"
+  }
  },
  "Nolde Stiftung Seebüll": {
   "artikel": "Nolde Stiftung Seebüll",
@@ -2283,7 +3118,14 @@
    "Non-Profit-Organisation"
   ],
   "website": "http://www.nolde-stiftung.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Das_Museum_in_Seeb%C3%BCll_nach_der_umfassenden_Renovierung_-_Aufnahme_vom_September_2022.jpg/500px-Das_Museum_in_Seeb%C3%BCll_nach_der_umfassenden_Renovierung_-_Aufnahme_vom_September_2022.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "JensKunstfreund",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Das_Museum_in_Seeb%C3%BCll_nach_der_umfassenden_Renovierung_-_Aufnahme_vom_September_2022.jpg"
+  }
  },
  "NordArt": {
   "artikel": "NordArt",
@@ -2296,7 +3138,8 @@
    "Veranstaltungsfolge"
   ],
   "website": "https://www.nordart.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Nordfriesland": {
   "artikel": "Nordfriesland",
@@ -2308,7 +3151,14 @@
    "Region"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Friesengebiet.png/500px-Friesengebiet.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Temmo Bosse",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Friesengebiet.png"
+  }
  },
  "Nordsee": {
   "artikel": "Nordsee",
@@ -2320,7 +3170,14 @@
    "Meer"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_NorthSea1_2.jpg/500px-NASA_NorthSea1_2.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "MODIS Rapid Response Team, NASA/GSFC",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:NASA_NorthSea1_2.jpg"
+  }
  },
  "Northeimer Seenplatte": {
   "artikel": "Northeimer Seenplatte",
@@ -2332,7 +3189,14 @@
    "See"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Northeim_und_Northeimer_Seenplatte.jpg/500px-Northeim_und_Northeimer_Seenplatte.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Toksave",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Northeim_und_Northeimer_Seenplatte.jpg"
+  }
  },
  "Oberelsbach": {
   "artikel": "Oberelsbach",
@@ -2345,7 +3209,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "http://www.oberelsbach-rhoen.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Oberweißbacher Bergbahn": {
   "artikel": "Oberweißbacher Bergbahn",
@@ -2359,7 +3224,14 @@
    "Adhäsionsbahn"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bergbahn-Lichtenhain6.jpg/500px-Bergbahn-Lichtenhain6.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "SchiDD",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Bergbahn-Lichtenhain6.jpg"
+  }
  },
  "Ochsenfurt": {
   "artikel": "Ochsenfurt",
@@ -2371,7 +3243,8 @@
    "Stadt in Deutschland"
   ],
   "website": "http://www.ochsenfurt.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Oldisleben": {
   "artikel": "Oldisleben",
@@ -2384,7 +3257,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.stadtanderschmuecke.de/verzeichnis/visitenkarte.php?mandat=202387",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "PS-Speicher": {
   "artikel": "PS-Speicher",
@@ -2397,7 +3271,14 @@
    "Automuseum"
   ],
   "website": "https://ps-speicher.de/en/index.php",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gorgeous_PS_Speicher.jpg/500px-Gorgeous_PS_Speicher.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Dan elgud",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Gorgeous_PS_Speicher.jpg"
+  }
  },
  "Petersberg (Hessen)": {
   "artikel": "Petersberg (Hessen)",
@@ -2409,7 +3290,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.petersberg.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Pfalz und Kloster Memleben": {
   "artikel": "Pfalz und Kloster Memleben",
@@ -2422,7 +3304,14 @@
    "Siedlung"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Memleben_Marienkirche_052.jpg/500px-Memleben_Marienkirche_052.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "GFreihalter",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Memleben_Marienkirche_052.jpg"
+  }
  },
  "Point Alpha": {
   "artikel": "Point Alpha",
@@ -2436,7 +3325,14 @@
    "Archiv"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Point_Alpha_Beobachtungsturm.jpg/500px-Point_Alpha_Beobachtungsturm.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Marius.auth",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Point_Alpha_Beobachtungsturm.jpg"
+  }
  },
  "Rammelsberg": {
   "artikel": "Rammelsberg",
@@ -2449,7 +3345,14 @@
    "Geotop"
   ],
   "website": "http://www.rammelsberg.de/index.php",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bergwerk_Rammelsberg.jpg/500px-Bergwerk_Rammelsberg.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Gavailer",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Bergwerk_Rammelsberg.jpg"
+  }
  },
  "Rasdorf": {
   "artikel": "Rasdorf",
@@ -2461,7 +3364,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.rasdorf.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Reichsabtei Rot an der Rot": {
   "artikel": "Reichsabtei Rot an der Rot",
@@ -2473,7 +3377,14 @@
    "Abtei"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Wappenbuch_Circulus_Suevicus_20.jpg/500px-Wappenbuch_Circulus_Suevicus_20.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Martin Hailler",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Wappenbuch_Circulus_Suevicus_20.jpg"
+  }
  },
  "Rendsburg": {
   "artikel": "Rendsburg",
@@ -2488,7 +3399,8 @@
    "Mittelzentrum"
   ],
   "website": "https://www.rendsburg.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Rhön": {
   "artikel": "Rhön",
@@ -2501,7 +3413,14 @@
    "Gebirge"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Rh%C3%B6n_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/500px-Rh%C3%B6n_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Thoroe",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Rh%C3%B6n_-_Deutsche_Mittelgebirge,_Serie_A-de.png"
+  }
  },
  "Romantische Straße": {
   "artikel": "Romantische Straße",
@@ -2513,7 +3432,14 @@
    "landschaftlich schöne Strecke"
   ],
   "website": "http://www.romantischestrasse.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Karte_Romantische_Stra%C3%9Fe_2016.png/500px-Karte_Romantische_Stra%C3%9Fe_2016.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "NordNordWest",
+   "lizenz": "CC BY-SA 3.0 de",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Karte_Romantische_Stra%C3%9Fe_2016.png"
+  }
  },
  "Rothenburg ob der Tauber": {
   "artikel": "Rothenburg ob der Tauber",
@@ -2526,7 +3452,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.rothenburg.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Rudolstadt": {
   "artikel": "Rudolstadt",
@@ -2538,7 +3465,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.rudolstadt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Röttingen": {
   "artikel": "Röttingen",
@@ -2550,7 +3478,8 @@
    "Stadt in Deutschland"
   ],
   "website": "http://www.roettingen.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Schleswig": {
   "artikel": "Schleswig",
@@ -2564,7 +3493,8 @@
    "Kreisstadt"
   ],
   "website": "https://www.schleswig.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Schlitz (Vogelsbergkreis)": {
   "artikel": "Schlitz (Vogelsbergkreis)",
@@ -2577,7 +3507,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.schlitz.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Schloss Aschach (Bad Bocklet)": {
   "artikel": "Schloss Aschach (Bad Bocklet)",
@@ -2590,7 +3521,14 @@
    "Archäologische Stätte"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Aschach%2C_Schloss_und_Schlossm%C3%BChle%2C_von_S%C3%BCdosten_Bad_Bocklet_20191216_002.jpg/500px-Aschach%2C_Schloss_und_Schlossm%C3%BChle%2C_von_S%C3%BCdosten_Bad_Bocklet_20191216_002.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Tilman2007",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aschach,_Schloss_und_Schlossm%C3%BChle,_von_S%C3%BCdosten_Bad_Bocklet_20191216_002.jpg"
+  }
  },
  "Schloss Beichlingen": {
   "artikel": "Schloss Beichlingen",
@@ -2604,7 +3542,14 @@
    "Hotel"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Schloss_Beichlingen.jpg/500px-Schloss_Beichlingen.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Wikiwerth",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Beichlingen.jpg"
+  }
  },
  "Schloss Berlepsch": {
   "artikel": "Schloss Berlepsch",
@@ -2616,7 +3561,14 @@
    "Schloss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Schloss_Berlepsch_Gesamtansicht_2026.jpg/500px-Schloss_Berlepsch_Gesamtansicht_2026.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Axel Hindemith",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Berlepsch_Gesamtansicht_2026.jpg"
+  }
  },
  "Schloss Brenz": {
   "artikel": "Schloss Brenz",
@@ -2628,7 +3580,8 @@
    "Schloss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Schloss Celle": {
   "artikel": "Celler Schloss",
@@ -2641,7 +3594,14 @@
    "königlicher Palast"
   ],
   "website": "http://www.schloss-celle.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Celler_Schloss_April_2010.jpg/500px-Celler_Schloss_April_2010.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Hajotthu 09:29, 20. Apr. 2010 (CEST)",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Celler_Schloss_April_2010.jpg"
+  }
  },
  "Schloss Fasanerie (Eichenzell)": {
   "artikel": "Schloss Fasanerie (Eichenzell)",
@@ -2654,7 +3614,14 @@
    "Museum"
   ],
   "website": "http://www.schloss-fasanerie.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Aerial_image_of_Schloss_Fasanerie_%28view_from_the_west%29.jpg/500px-Aerial_image_of_Schloss_Fasanerie_%28view_from_the_west%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Carsten Steger",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Schloss_Fasanerie_(view_from_the_west).jpg"
+  }
  },
  "Schloss Glücksburg (Glücksburg)": {
   "artikel": "Schloss Glücksburg (Glücksburg)",
@@ -2668,7 +3635,14 @@
    "Museum"
   ],
   "website": "https://www.schloss-gluecksburg.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Gluecksburg-LSG-Flensburger-Foerde-2020-16-msu-.jpg/500px-Gluecksburg-LSG-Flensburger-Foerde-2020-16-msu-.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Matthias Süßen",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Gluecksburg-LSG-Flensburger-Foerde-2020-16-msu-.jpg"
+  }
  },
  "Schloss Gottorf": {
   "artikel": "Schloss Gottorf",
@@ -2681,7 +3655,14 @@
    "Behausung"
   ],
   "website": "https://schloss-gottorf.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Schloss_Gottorf-msu-2020-2347.jpg/500px-Schloss_Gottorf-msu-2020-2347.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Matthias Süßen",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Gottorf-msu-2020-2347.jpg"
+  }
  },
  "Schloss Hellenstein": {
   "artikel": "Schloss Hellenstein",
@@ -2693,7 +3674,14 @@
    "Schloss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Das_Schloss_Hellenstein.jpg/500px-Das_Schloss_Hellenstein.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Holger Uwe Schmitt",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Das_Schloss_Hellenstein.jpg"
+  }
  },
  "Schloss Hohenschwangau": {
   "artikel": "Schloss Hohenschwangau",
@@ -2705,7 +3693,14 @@
    "Schloss"
   ],
   "website": "https://www.hohenschwangau.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hohenschwangau_%283383608894%29.jpg/500px-Hohenschwangau_%283383608894%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Pedro from Maia (Porto), Portugal",
+   "lizenz": "CC BY 2.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Hohenschwangau_(3383608894).jpg"
+  }
  },
  "Schloss Kapfenburg": {
   "artikel": "Schloss Kapfenburg",
@@ -2718,7 +3713,14 @@
    "Burg"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Aerial_image_of_the_Schloss_Kapfenburg_%28view_from_the_east%29.jpg/500px-Aerial_image_of_the_Schloss_Kapfenburg_%28view_from_the_east%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Carsten Steger",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Schloss_Kapfenburg_(view_from_the_east).jpg"
+  }
  },
  "Schloss Marienburg (Pattensen)": {
   "artikel": "Schloss Marienburg (Pattensen)",
@@ -2730,7 +3732,14 @@
    "Schloss"
   ],
   "website": "https://www.schloss-marienburg.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2021-03-30_121712_Pattensen_Schloss_Marienburg.jpg/500px-2021-03-30_121712_Pattensen_Schloss_Marienburg.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Tim Rademacher",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:2021-03-30_121712_Pattensen_Schloss_Marienburg.jpg"
+  }
  },
  "Schloss Molsdorf": {
   "artikel": "Schloss Molsdorf",
@@ -2742,7 +3751,14 @@
    "Schloss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Molsdorf_schloss_castle.JPG/500px-Molsdorf_schloss_castle.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Thuringius",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Molsdorf_schloss_castle.JPG"
+  }
  },
  "Schloss Neuschwanstein": {
   "artikel": "Schloss Neuschwanstein",
@@ -2757,7 +3773,14 @@
    "Museum"
   ],
   "website": "https://www.neuschwanstein.com/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Neuschwanstein_Castle_2024-02.jpg/500px-Neuschwanstein_Castle_2024-02.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Wilfredo Rodríguez (Wilfredor)",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg"
+  }
  },
  "Schloss Schillingsfürst": {
   "artikel": "Schloss Schillingsfürst",
@@ -2770,7 +3793,14 @@
    "königlicher Palast"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Aerial_image_of_the_Schloss_Schillingsf%C3%BCrst_%28view_from_the_southeast%29.jpg/500px-Aerial_image_of_the_Schloss_Schillingsf%C3%BCrst_%28view_from_the_southeast%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Carsten Steger",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Schloss_Schillingsf%C3%BCrst_(view_from_the_southeast).jpg"
+  }
  },
  "Schloss Spangenberg": {
   "artikel": "Schloss Spangenberg",
@@ -2782,7 +3812,14 @@
    "Schloss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Aerial_image_of_the_Spangenberg_Castle_%28view_from_the_southwest%29.jpg/500px-Aerial_image_of_the_Spangenberg_Castle_%28view_from_the_southwest%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Carsten Steger",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Spangenberg_Castle_(view_from_the_southwest).jpg"
+  }
  },
  "Schloss Werneck": {
   "artikel": "Schloss Werneck",
@@ -2795,7 +3832,14 @@
    "Krankenhaus"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Schloss_Werneck%2C_4.jpg/500px-Schloss_Werneck%2C_4.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Rainer Lippert",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Schloss_Werneck,_4.jpg"
+  }
  },
  "Schmalkalden": {
   "artikel": "Schmalkalden",
@@ -2808,7 +3852,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.schmalkalden.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Schwangau": {
   "artikel": "Schwangau",
@@ -2821,7 +3866,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.schwangau.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Schweinfurt": {
   "artikel": "Schweinfurt",
@@ -2837,7 +3883,8 @@
    "Optionskommune"
   ],
   "website": "https://www.schweinfurt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Schwäbisches Bauernhofmuseum": {
   "artikel": "Schwäbisches Freilichtmuseum Illerbeuren",
@@ -2849,7 +3896,8 @@
    "Freilichtmuseum"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Schönenbergkirche": {
   "artikel": "Schönenbergkirche",
@@ -2861,7 +3909,14 @@
    "Wallfahrtskirche"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1682-1695_wurde_die_Wallfahrtskirche_Sch%C3%B6nenberg_erbaut._07.jpg/500px-1682-1695_wurde_die_Wallfahrtskirche_Sch%C3%B6nenberg_erbaut._07.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Holger Uwe Schmitt",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:1682-1695_wurde_die_Wallfahrtskirche_Sch%C3%B6nenberg_erbaut._07.jpg"
+  }
  },
  "Serengeti-Park": {
   "artikel": "Serengeti-Park",
@@ -2874,7 +3929,14 @@
    "Themenpark"
   ],
   "website": "https://www.serengeti-park.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Serengetipark_Eingang.jpg/500px-Serengetipark_Eingang.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Axel Hindemith",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Serengetipark_Eingang.jpg"
+  }
  },
  "Snow Dome Bispingen": {
   "artikel": "Snow World Bispingen",
@@ -2886,7 +3948,14 @@
    "Skihalle"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Aussenansicht_Snowdome_Bispingen_2008_PD_49.JPG/500px-Aussenansicht_Snowdome_Bispingen_2008_PD_49.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Kamel15",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aussenansicht_Snowdome_Bispingen_2008_PD_49.JPG"
+  }
  },
  "Soltau-Therme": {
   "artikel": "Soltau-Therme",
@@ -2900,7 +3969,14 @@
    "Solbad"
   ],
   "website": "https://www.soltau-therme-online.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Soltau_-_Soltau-Therme_01_ies.jpg/500px-Soltau_-_Soltau-Therme_01_ies.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Frank Vincentz",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Soltau_-_Soltau-Therme_01_ies.jpg"
+  }
  },
  "Sontheim an der Brenz": {
   "artikel": "Sontheim an der Brenz",
@@ -2912,7 +3988,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "http://www.sontheim-brenz.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "St. Peter (Petersberg)": {
   "artikel": "St. Peter (Petersberg)",
@@ -2924,7 +4001,14 @@
    "Pfarrkirche"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/St_Peter_Liobakirche.jpg/500px-St_Peter_Liobakirche.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Marius.auth",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:St_Peter_Liobakirche.jpg"
+  }
  },
  "St. Ulrich (Seeg)": {
   "artikel": "St. Ulrich (Seeg)",
@@ -2936,7 +4020,14 @@
    "Pfarrkirche"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/SeegKirche_pano-MJ.jpg/500px-SeegKirche_pano-MJ.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "LoKiLeCh",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:SeegKirche_pano-MJ.jpg"
+  }
  },
  "Staatstheater Meiningen": {
   "artikel": "Staatstheater Meiningen",
@@ -2948,7 +4039,14 @@
    "Theatergesellschaft"
   ],
   "website": "https://www.staatstheater-meiningen.de/start/index.html",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Das_Meininger_Theater_-_Fassade.jpg/500px-Das_Meininger_Theater_-_Fassade.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "foto-ed",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Das_Meininger_Theater_-_Fassade.jpg"
+  }
  },
  "Stadtlauringen": {
   "artikel": "Stadtlauringen",
@@ -2961,7 +4059,8 @@
    "Gemeinde in Deutschland ohne Stadtrecht"
   ],
   "website": "https://www.stadtlauringen.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Steiff Museum": {
   "artikel": "Steiff Museum",
@@ -2973,7 +4072,14 @@
    "Museum"
   ],
   "website": "https://corporate.steiff.com/de/museum/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Die_Welt_von_Steiff_Museum_Giengen_2006-03.jpg/500px-Die_Welt_von_Steiff_Museum_Giengen_2006-03.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Klaus-Dieter Keller",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Die_Welt_von_Steiff_Museum_Giengen_2006-03.jpg"
+  }
  },
  "Steigerwald": {
   "artikel": "Steigerwald",
@@ -2986,7 +4092,14 @@
    "Gebirge"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Naturpark_Steigerwald_map.png/500px-Naturpark_Steigerwald_map.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Periphrastika",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Naturpark_Steigerwald_map.png"
+  }
  },
  "Steinheimer Becken": {
   "artikel": "Steinheimer Becken",
@@ -2999,7 +4112,14 @@
    "Geotop"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Steinheimer_Krater.jpg/500px-Steinheimer_Krater.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Koolpin Gorge",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Steinheimer_Krater.jpg"
+  }
  },
  "Steinsburgmuseum": {
   "artikel": "Steinsburgmuseum",
@@ -3011,7 +4131,14 @@
    "Museum"
   ],
   "website": "http://steinsburgmuseum.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Au%C3%9Fenansicht_Steinsburgmuseum_2.jpg/500px-Au%C3%9Fenansicht_Steinsburgmuseum_2.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "MarcelBuehner",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Au%C3%9Fenansicht_Steinsburgmuseum_2.jpg"
+  }
  },
  "Stiftsruine Bad Hersfeld": {
   "artikel": "Stiftsruine Bad Hersfeld",
@@ -3023,7 +4150,14 @@
    "Ruine"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Stiftsruine_hersfeld_oben.jpg/500px-Stiftsruine_hersfeld_oben.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "2micha",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Stiftsruine_hersfeld_oben.jpg"
+  }
  },
  "Streuobst": {
   "artikel": "Streuobstwiese",
@@ -3033,7 +4167,14 @@
   "lon": null,
   "ist_ein": [],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Tuebingen_Streuobstwiese.jpg/500px-Tuebingen_Streuobstwiese.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "ulrichstill",
+   "lizenz": "CC BY-SA 2.0 de",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Tuebingen_Streuobstwiese.jpg"
+  }
  },
  "Suhl": {
   "artikel": "Suhl",
@@ -3049,7 +4190,8 @@
    "Stadt in Deutschland"
   ],
   "website": "http://www.suhltrifft.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Sömmerda": {
   "artikel": "Sömmerda",
@@ -3062,7 +4204,8 @@
    "Kreisstadt"
   ],
   "website": "https://www.soemmerda.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Tauber": {
   "artikel": "Tauber",
@@ -3074,7 +4217,14 @@
    "Fluss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Wertheim%2C_Spaziergang_entlang_der_Tauber._01.jpg/500px-Wertheim%2C_Spaziergang_entlang_der_Tauber._01.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Holger Uwe Schmitt",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Wertheim,_Spaziergang_entlang_der_Tauber._01.jpg"
+  }
  },
  "Tegelbergbahn": {
   "artikel": "Tegelbergbahn",
@@ -3086,7 +4236,14 @@
    "Pendelseilbahn"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tegelbergbahn_-_Kabine_und_Talstation_%283225%29.jpg/500px-Tegelbergbahn_-_Kabine_und_Talstation_%283225%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Raimond Spekking",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Tegelbergbahn_-_Kabine_und_Talstation_(3225).jpg"
+  }
  },
  "Thüringer Zoopark Erfurt": {
   "artikel": "Thüringer Zoopark Erfurt",
@@ -3098,7 +4255,8 @@
    "Zoo"
   ],
   "website": "https://www.zoopark-erfurt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Tiefer Stollen (Wasseralfingen)": {
   "artikel": "Tiefer Stollen (Wasseralfingen)",
@@ -3110,7 +4268,14 @@
    "Schaubergwerk"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Eingang_Besucherbergwerk_Tiefer_Stollen_heute.JPG/500px-Eingang_Besucherbergwerk_Tiefer_Stollen_heute.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Einsteins",
+   "lizenz": "CC BY-SA 2.0 de",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Eingang_Besucherbergwerk_Tiefer_Stollen_heute.JPG"
+  }
  },
  "Tierpark Arche Warder": {
   "artikel": "Tierpark Arche Warder",
@@ -3124,7 +4289,14 @@
    "Museum"
   ],
   "website": "https://www.arche-warder.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Matthias_Suessen_Kiel-6367.jpg/500px-Matthias_Suessen_Kiel-6367.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "User:Matthias Süßen",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Matthias_Suessen_Kiel-6367.jpg"
+  }
  },
  "Tierpark Gettorf": {
   "artikel": "Tierpark Gettorf",
@@ -3136,7 +4308,14 @@
    "Zoo"
   ],
   "website": "https://tierparkgettorf.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Gettorf_-_Tierpark_03_ies.jpg/500px-Gettorf_-_Tierpark_03_ies.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Frank Vincentz",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Gettorf_-_Tierpark_03_ies.jpg"
+  }
  },
  "Tierpark Neumünster": {
   "artikel": "Tierpark Neumünster",
@@ -3148,7 +4327,14 @@
    "Zoo"
   ],
   "website": "https://www.tierparkneumuenster.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tierpark_Neumuenster_neuer_Eingangsbereich.JPG/500px-Tierpark_Neumuenster_neuer_Eingangsbereich.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "JLKiel",
+   "lizenz": "CC0",
+   "lizenz_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Tierpark_Neumuenster_neuer_Eingangsbereich.JPG"
+  }
  },
  "Tierpark Sababurg": {
   "artikel": "Tierpark Sababurg",
@@ -3160,7 +4346,14 @@
    "Zoo"
   ],
   "website": "http://www.tierpark-sababurg.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Tierpark_Sababurg_Wildpark.jpg/500px-Tierpark_Sababurg_Wildpark.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Presse03",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Tierpark_Sababurg_Wildpark.jpg"
+  }
  },
  "Tolk-Schau": {
   "artikel": "Tolk-Schau",
@@ -3172,7 +4365,14 @@
    "Vergnügungspark"
   ],
   "website": "http://www.tolk-schau.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eingang_Tolkschau_2018.jpg/500px-Eingang_Tolkschau_2018.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Marseille77",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Eingang_Tolkschau_2018.jpg"
+  }
  },
  "Treene": {
   "artikel": "Treene",
@@ -3184,7 +4384,14 @@
    "Fluss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Eider_Treene2.gif/500px-Eider_Treene2.gif?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Ulamm 15:35, 11 February 2008 (UTC)",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Eider_Treene2.gif"
+  }
  },
  "Tuch und Technik Textilmuseum Neumünster": {
   "artikel": "Museum Tuch + Technik Neumünster",
@@ -3196,7 +4403,14 @@
    "Museum"
   ],
   "website": "http://www.tuch-und-technik.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Museum_Tuch_%2B_Technik_Neum%C3%BCnster.jpg/500px-Museum_Tuch_%2B_Technik_Neum%C3%BCnster.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "SpinningJenny",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Museum_Tuch_%2B_Technik_Neum%C3%BCnster.jpg"
+  }
  },
  "UNESCO": {
   "artikel": "UNESCO",
@@ -3209,7 +4423,8 @@
    "zwischenstaatliche Organisation"
   ],
   "website": "https://unesco.org/en",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "UNESCO-Welterbe": {
   "artikel": "UNESCO-Welterbe",
@@ -3222,7 +4437,14 @@
    "Schutzbezeichnung"
   ],
   "website": "https://whc.unesco.org",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Unesco_world_heritage_sites.png/500px-Unesco_world_heritage_sites.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Jkan997",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Unesco_world_heritage_sites.png"
+  }
  },
  "Uffenheim": {
   "artikel": "Uffenheim",
@@ -3234,7 +4456,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.uffenheim.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Ulmer Münster": {
   "artikel": "Ulmer Münster",
@@ -3246,7 +4469,14 @@
    "Kirchengebäude"
   ],
   "website": "https://ulmer-muenster.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ulmer_M%C3%BCnster-M%C3%BCnsterplatz_%28cropped%29.jpg/500px-Ulmer_M%C3%BCnster-M%C3%BCnsterplatz_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Martin Kraft",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Ulmer_M%C3%BCnster-M%C3%BCnsterplatz_(cropped).jpg"
+  }
  },
  "Unewatt": {
   "artikel": "Unewatt",
@@ -3258,7 +4488,14 @@
    "Dorf"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Langenballig%2C_museum_village_Unewatt%2C_the_inn.jpg/500px-Langenballig%2C_museum_village_Unewatt%2C_the_inn.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Dguendel",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Langenballig,_museum_village_Unewatt,_the_inn.jpg"
+  }
  },
  "Viba": {
   "artikel": "Viba",
@@ -3273,7 +4510,14 @@
    "Herstellung von Waren"
   ],
   "website": "https://viba-sweets.de",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Viba_logo_flaeche_RGB.jpg/500px-Viba_logo_flaeche_RGB.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Viba sweets",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Viba_logo_flaeche_RGB.jpg"
+  }
  },
  "Vogelpark Walsrode": {
   "artikel": "Weltvogelpark Walsrode",
@@ -3286,7 +4530,14 @@
    "Naturschutzgebiet"
   ],
   "website": "https://www.weltvogelpark.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/VPW_Parkanlage.jpg/500px-VPW_Parkanlage.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Thomas Hermes",
+   "lizenz": "CC BY 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:VPW_Parkanlage.jpg"
+  }
  },
  "Vöhlinschloss": {
   "artikel": "Vöhlinschloss",
@@ -3298,7 +4549,14 @@
    "Bauwerk"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Voehlinschloss_Illertissen.jpg/500px-Voehlinschloss_Illertissen.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Eypo",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Voehlinschloss_Illertissen.jpg"
+  }
  },
  "Wallfahrtskirche (Maria-Rain)": {
   "artikel": "Wallfahrtskirche (Maria-Rain)",
@@ -3311,7 +4569,14 @@
    "Pfarrkirche"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Maria_Rain_Kirche.JPG/500px-Maria_Rain_Kirche.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "user:herzemann",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Maria_Rain_Kirche.JPG"
+  }
  },
  "Wasserkuppe": {
   "artikel": "Wasserkuppe",
@@ -3325,7 +4590,14 @@
    "Höchster Punkt"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Wasserkuppe_von_Norden.JPG/500px-Wasserkuppe_von_Norden.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "J. Braukmann Milseburg",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Wasserkuppe_von_Norden.JPG"
+  }
  },
  "Weimar": {
   "artikel": "Weimar",
@@ -3340,7 +4612,8 @@
    "kreisfreie Stadt in Thüringen"
   ],
   "website": "https://www.weimar.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Weißenhorn": {
   "artikel": "Weißenhorn",
@@ -3352,7 +4625,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://weissenhorn.de",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Weißensee (Thüringen)": {
   "artikel": "Weißensee (Thüringen)",
@@ -3364,7 +4638,14 @@
    "Stadt in Deutschland"
   ],
   "website": "https://www.weissensee.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Wappen_Wei%C3%9Fensee_%28Th%C3%BCringen%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "urheber": "",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Wappen_Wei%C3%9Fensee_(Th%C3%BCringen).jpg"
+  }
  },
  "Welfen": {
   "artikel": "Welfen",
@@ -3377,7 +4658,14 @@
    "Königshaus"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Stammbaum-Welfen.JPG/500px-Stammbaum-Welfen.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "unbekannt; wohl im Kloster Weingarten entstanden",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Stammbaum-Welfen.JPG"
+  }
  },
  "Werra": {
   "artikel": "Werra",
@@ -3389,7 +4677,14 @@
    "Fluss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Weser_Hann.M%C3%BCnden.jpg/500px-Weser_Hann.M%C3%BCnden.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Ingo2802",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Weser_Hann.M%C3%BCnden.jpg"
+  }
  },
  "Weser": {
   "artikel": "Weser",
@@ -3401,7 +4696,14 @@
    "Fluss"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Weser_Einzugsgebiet.png/500px-Weser_Einzugsgebiet.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "NordNordWest",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Weser_Einzugsgebiet.png"
+  }
  },
  "Weserbergland": {
   "artikel": "Weserbergland",
@@ -3413,7 +4715,8 @@
    "Gebirge"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Wietze": {
   "artikel": "Wietze",
@@ -3426,7 +4729,14 @@
    "Einheitsgemeinde"
   ],
   "website": "https://www.wietze.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Wappen_der_Gemeinde_Wietze.png/500px-Wappen_der_Gemeinde_Wietze.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Autor/-in unbekanntUnknown author",
+   "lizenz": "Public domain",
+   "lizenz_url": null,
+   "seite": "https://commons.wikimedia.org/wiki/File:Wappen_der_Gemeinde_Wietze.png"
+  }
  },
  "Wildpark Eekholt": {
   "artikel": "Wildpark Eekholt",
@@ -3439,7 +4749,14 @@
    "Naturerlebnisraum in Schleswig-Holstein"
   ],
   "website": "https://www.wildpark-eekholt.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Wildpark_Eekholt_NIK_2400.JPG/500px-Wildpark_Eekholt_NIK_2400.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Nightflyer",
+   "lizenz": "CC BY 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Wildpark_Eekholt_NIK_2400.JPG"
+  }
  },
  "Wildpark Knüll": {
   "artikel": "Wildpark Knüll",
@@ -3451,7 +4768,14 @@
    "Zoo"
   ],
   "website": "http://www.wildpark-knuell.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Streuflingskopf_02.jpg/500px-Streuflingskopf_02.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Jkü",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Streuflingskopf_02.jpg"
+  }
  },
  "Wildpark Lüneburger Heide": {
   "artikel": "Wildpark Lüneburger Heide",
@@ -3463,7 +4787,14 @@
    "Zoo"
   ],
   "website": "http://www.wild-park.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/EingangWP.jpg/500px-EingangWP.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Wildpark Lüneburger Heide",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:EingangWP.jpg"
+  }
  },
  "Wildpark Schwarze Berge": {
   "artikel": "Wildpark Schwarze Berge",
@@ -3475,7 +4806,14 @@
    "Zoo"
   ],
   "website": "http://www.wildpark-schwarze-berge.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Eingang_Wildpark_Schwarze_Berge.jpg/500px-Eingang_Wildpark_Schwarze_Berge.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Haengebauch",
+   "lizenz": "CC BY 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Eingang_Wildpark_Schwarze_Berge.jpg"
+  }
  },
  "Wilseder Berg": {
   "artikel": "Wilseder Berg",
@@ -3488,7 +4826,14 @@
    "Tourismusziel"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Wilseder_Berg_006.jpg/500px-Wilseder_Berg_006.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Willow",
+   "lizenz": "CC BY 2.5",
+   "lizenz_url": "https://creativecommons.org/licenses/by/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:Wilseder_Berg_006.jpg"
+  }
  },
  "Würzburger Residenz": {
   "artikel": "Würzburger Residenz",
@@ -3502,7 +4847,14 @@
    "Palast"
   ],
   "website": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm",
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Aerial_image_of_W%C3%BCrzburg_Residence_%28view_from_the_east%29.jpg/500px-Aerial_image_of_W%C3%BCrzburg_Residence_%28view_from_the_east%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "Carsten Steger",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_W%C3%BCrzburg_Residence_(view_from_the_east).jpg"
+  }
  },
  "Zella-Mehlis": {
   "artikel": "Zella-Mehlis",
@@ -3514,7 +4866,8 @@
    "Stadt in Deutschland"
   ],
   "website": "https://zella-mehlis.de/",
-  "unesco": false
+  "unesco": false,
+  "bild": null
  },
  "Zitadelle Petersberg": {
   "artikel": "Zitadelle Petersberg",
@@ -3526,6 +4879,13 @@
    "Zitadelle"
   ],
   "website": null,
-  "unesco": false
+  "unesco": false,
+  "bild": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/LuftbildPetersberg.jpg/500px-LuftbildPetersberg.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "urheber": "TomKidd",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenz_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:LuftbildPetersberg.jpg"
+  }
  }
 }
