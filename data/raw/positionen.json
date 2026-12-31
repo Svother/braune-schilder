@@ -1,0 +1,2627 @@
+{
+ "A7-0000-0": {
+  "lat": 54.79287,
+  "lon": 9.33473,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0001-0": {
+  "lat": 54.791151,
+  "lon": 9.335599,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0002-0": {
+  "lat": 54.786026,
+  "lon": 9.338198,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0003-0": {
+  "lat": 54.78433,
+  "lon": 9.339065,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0004-2": {
+  "lat": 54.757384,
+  "lon": 9.366284,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0005-0": {
+  "lat": 54.753853,
+  "lon": 9.371065,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0006-2": {
+  "lat": 54.718904,
+  "lon": 9.398879,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0007-2": {
+  "lat": 54.718036,
+  "lon": 9.399321,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0008-2": {
+  "lat": 54.713455,
+  "lon": 9.400196,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0009-0": {
+  "lat": 54.682235,
+  "lon": 9.417373,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0010-2": {
+  "lat": 54.640172,
+  "lon": 9.438242,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0011-0": {
+  "lat": 54.542765,
+  "lon": 9.469797,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0012-0": {
+  "lat": 54.541041,
+  "lon": 9.470742,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0013-0": {
+  "lat": 54.538538,
+  "lon": 9.472447,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0014-2": {
+  "lat": 54.512999,
+  "lon": 9.497184,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0015-2": {
+  "lat": 54.512159,
+  "lon": 9.497828,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0016-2": {
+  "lat": 54.509626,
+  "lon": 9.499712,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0017-0": {
+  "lat": 54.500242,
+  "lon": 9.511164,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0018-0": {
+  "lat": 54.495528,
+  "lon": 9.518425,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0019-2": {
+  "lat": 54.47123,
+  "lon": 9.554881,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0020-2": {
+  "lat": 54.470137,
+  "lon": 9.557321,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0021-2": {
+  "lat": 54.467883,
+  "lon": 9.562116,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0022-2": {
+  "lat": 54.466688,
+  "lon": 9.564428,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0023-0": {
+  "lat": 54.422316,
+  "lon": 9.603137,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0024-0": {
+  "lat": 54.415926,
+  "lon": 9.611536,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0025-2": {
+  "lat": 54.376023,
+  "lon": 9.660851,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0026-0": {
+  "lat": 54.36502,
+  "lon": 9.671034,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0027-0": {
+  "lat": 54.36005,
+  "lon": 9.677747,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0028-0": {
+  "lat": 54.358732,
+  "lon": 9.679731,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0029-0": {
+  "lat": 54.357363,
+  "lon": 9.681619,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0030-2": {
+  "lat": 54.322903,
+  "lon": 9.737874,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0031-2": {
+  "lat": 54.317007,
+  "lon": 9.7443,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0032-2": {
+  "lat": 54.316211,
+  "lon": 9.745099,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0033-2": {
+  "lat": 54.263475,
+  "lon": 9.793591,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0034-2": {
+  "lat": 54.256496,
+  "lon": 9.803305,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0035-0": {
+  "lat": 54.23575,
+  "lon": 9.827543,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0036-0": {
+  "lat": 54.231126,
+  "lon": 9.834816,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0037-2": {
+  "lat": 54.197124,
+  "lon": 9.888796,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0038-2": {
+  "lat": 54.195431,
+  "lon": 9.894181,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0039-0": {
+  "lat": 54.190442,
+  "lon": 9.924002,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0040-2": {
+  "lat": 54.173717,
+  "lon": 9.956643,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0041-0": {
+  "lat": 54.105985,
+  "lon": 9.94094,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0042-0": {
+  "lat": 54.085806,
+  "lon": 9.92765,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0043-0": {
+  "lat": 54.065507,
+  "lon": 9.922644,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0044-2": {
+  "lat": 54.054115,
+  "lon": 9.925204,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0045-2": {
+  "lat": 54.052278,
+  "lon": 9.925991,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0046-2": {
+  "lat": 54.051361,
+  "lon": 9.926399,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0047-2": {
+  "lat": 54.026592,
+  "lon": 9.932281,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0048-0": {
+  "lat": 53.928666,
+  "lon": 9.942125,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0049-0": {
+  "lat": 53.87598,
+  "lon": 9.946979,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0050-2": {
+  "lat": 53.873237,
+  "lon": 9.947148,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0051-2": {
+  "lat": 53.832467,
+  "lon": 9.92499,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0052-2": {
+  "lat": 53.418358,
+  "lon": 9.974202,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0053-0": {
+  "lat": 53.294232,
+  "lon": 10.076443,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0054-0": {
+  "lat": 53.260019,
+  "lon": 10.087979,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0055-2": {
+  "lat": 53.210661,
+  "lon": 10.077884,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0056-0": {
+  "lat": 53.209767,
+  "lon": 10.078085,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0057-2": {
+  "lat": 53.170654,
+  "lon": 10.074552,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0058-0": {
+  "lat": 53.141724,
+  "lon": 10.006657,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0059-0": {
+  "lat": 53.12182,
+  "lon": 9.988021,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0060-0": {
+  "lat": 53.05979,
+  "lon": 9.954154,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0061-2": {
+  "lat": 53.042167,
+  "lon": 9.949322,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0062-2": {
+  "lat": 53.033566,
+  "lon": 9.946473,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0063-0": {
+  "lat": 53.027829,
+  "lon": 9.942315,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0064-2": {
+  "lat": 53.012185,
+  "lon": 9.931163,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0065-2": {
+  "lat": 52.974738,
+  "lon": 9.918179,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0066-2": {
+  "lat": 52.966992,
+  "lon": 9.905671,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0067-0": {
+  "lat": 52.959925,
+  "lon": 9.894257,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0068-2": {
+  "lat": 52.912682,
+  "lon": 9.798525,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0069-0": {
+  "lat": 52.861238,
+  "lon": 9.721042,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0070-2": {
+  "lat": 52.833383,
+  "lon": 9.685962,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0071-0": {
+  "lat": 52.824473,
+  "lon": 9.684314,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0072-0": {
+  "lat": 52.789173,
+  "lon": 9.672952,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0073-2": {
+  "lat": 52.753843,
+  "lon": 9.666062,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0074-2": {
+  "lat": 52.74425,
+  "lon": 9.66901,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0075-0": {
+  "lat": 52.724209,
+  "lon": 9.679245,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0076-0": {
+  "lat": 52.684308,
+  "lon": 9.689791,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0077-2": {
+  "lat": 52.664118,
+  "lon": 9.697767,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0078-2": {
+  "lat": 52.644221,
+  "lon": 9.710922,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0079-2": {
+  "lat": 52.62003,
+  "lon": 9.730268,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0080-0": {
+  "lat": 52.452332,
+  "lon": 9.861668,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.87
+ },
+ "A7-0081-2": {
+  "lat": 52.405581,
+  "lon": 9.898252,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 11.62
+ },
+ "A7-0082-2": {
+  "lat": 52.339925,
+  "lon": 9.866224,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.69
+ },
+ "A7-0083-0": {
+  "lat": 52.326477,
+  "lon": 9.863531,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.57
+ },
+ "A7-0084-0": {
+  "lat": 52.212789,
+  "lon": 9.933925,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 12.0
+ },
+ "A7-0085-0": {
+  "lat": 52.210994,
+  "lon": 9.934192,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 12.0
+ },
+ "A7-0086-2": {
+  "lat": 52.147592,
+  "lon": 10.0134,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.0
+ },
+ "A7-0087-2": {
+  "lat": 52.133393,
+  "lon": 10.031346,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.0
+ },
+ "A7-0088-0": {
+  "lat": 52.120793,
+  "lon": 10.105627,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0089-0": {
+  "lat": 52.11246,
+  "lon": 10.131154,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0090-0": {
+  "lat": 51.96838,
+  "lon": 10.14425,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 14.5
+ },
+ "A7-0091-2": {
+  "lat": 51.954855,
+  "lon": 10.140425,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 14.5
+ },
+ "A7-0092-2": {
+  "lat": 51.932327,
+  "lon": 10.14473,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 14.5
+ },
+ "A7-0093-0": {
+  "lat": 51.926088,
+  "lon": 10.141854,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 14.5
+ },
+ "A7-0094-2": {
+  "lat": 51.921362,
+  "lon": 10.138697,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 14.5
+ },
+ "A7-0095-2": {
+  "lat": 51.909264,
+  "lon": 10.134234,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 14.5
+ },
+ "A7-0096-2": {
+  "lat": 51.828921,
+  "lon": 10.113663,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 6.0
+ },
+ "A7-0097-2": {
+  "lat": 51.767017,
+  "lon": 10.022696,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0098-0": {
+  "lat": 51.753593,
+  "lon": 10.0114,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0099-0": {
+  "lat": 51.752719,
+  "lon": 10.011061,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0100-0": {
+  "lat": 51.741878,
+  "lon": 10.004635,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0101-2": {
+  "lat": 51.724033,
+  "lon": 9.950414,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0102-2": {
+  "lat": 51.721279,
+  "lon": 9.94669,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0103-2": {
+  "lat": null,
+  "lon": null,
+  "coord_source": null,
+  "coord_accuracy": "keine",
+  "grund": "ohne Kilometerangabe"
+ },
+ "A7-0104-0": {
+  "lat": 51.66294,
+  "lon": 9.917387,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0105-0": {
+  "lat": 51.66209,
+  "lon": 9.916915,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0106-0": {
+  "lat": 51.586338,
+  "lon": 9.911244,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0107-2": {
+  "lat": 51.576915,
+  "lon": 9.909806,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0108-2": {
+  "lat": 51.502837,
+  "lon": 9.878257,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0109-2": {
+  "lat": 51.463644,
+  "lon": 9.870223,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.0
+ },
+ "A7-0110-0": {
+  "lat": 51.438141,
+  "lon": 9.833491,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 31.0
+ },
+ "A7-0111-0": {
+  "lat": 51.402332,
+  "lon": 9.802254,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 26.0
+ },
+ "A7-0112-2": {
+  "lat": 51.399617,
+  "lon": 9.793509,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 26.0
+ },
+ "A7-0113-2": {
+  "lat": 51.406744,
+  "lon": 9.743126,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 26.0
+ },
+ "A7-0114-2": {
+  "lat": 51.357162,
+  "lon": 9.612803,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 26.0
+ },
+ "A7-0115-0": {
+  "lat": 51.333701,
+  "lon": 9.584193,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 26.0
+ },
+ "A7-0116-0": {
+  "lat": 51.331126,
+  "lon": 9.580439,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 26.0
+ },
+ "A7-0117-0": {
+  "lat": 51.329838,
+  "lon": 9.578562,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 26.0
+ },
+ "A7-0118-2": {
+  "lat": 51.322754,
+  "lon": 9.568247,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 26.0
+ },
+ "A7-0119-0": {
+  "lat": 51.236804,
+  "lon": 9.496933,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 5.0
+ },
+ "A7-0120-0": {
+  "lat": 51.234165,
+  "lon": 9.493059,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 5.0
+ },
+ "A7-0121-2": {
+  "lat": 51.224536,
+  "lon": 9.480318,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 5.0
+ },
+ "A7-0122-2": {
+  "lat": 51.22123,
+  "lon": 9.478114,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 5.0
+ },
+ "A7-0123-2": {
+  "lat": 51.159545,
+  "lon": 9.48156,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 6.0
+ },
+ "A7-0124-0": {
+  "lat": 51.155992,
+  "lon": 9.4813,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 6.0
+ },
+ "A7-0125-0": {
+  "lat": 51.152846,
+  "lon": 9.478596,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 6.0
+ },
+ "A7-0126-0": {
+  "lat": 51.111495,
+  "lon": 9.483833,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0127-2": {
+  "lat": 51.100902,
+  "lon": 9.485305,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 5.0
+ },
+ "A7-0128-2": {
+  "lat": 51.061088,
+  "lon": 9.494416,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.5
+ },
+ "A7-0129-2": {
+  "lat": 51.056238,
+  "lon": 9.495591,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.5
+ },
+ "A7-0130-0": {
+  "lat": 51.027253,
+  "lon": 9.4854,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.5
+ },
+ "A7-0131-0": {
+  "lat": 51.017698,
+  "lon": 9.48918,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.5
+ },
+ "A7-0132-2": {
+  "lat": 50.977804,
+  "lon": 9.472374,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0133-2": {
+  "lat": 50.958615,
+  "lon": 9.491705,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0134-0": {
+  "lat": 50.958615,
+  "lon": 9.491705,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0135-0": {
+  "lat": 50.931566,
+  "lon": 9.543957,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0136-2": {
+  "lat": 50.90087,
+  "lon": 9.584895,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0137-0": {
+  "lat": 50.759484,
+  "lon": 9.605525,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0138-2": {
+  "lat": 50.756464,
+  "lon": 9.614371,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0139-0": {
+  "lat": 50.709275,
+  "lon": 9.66896,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0140-0": {
+  "lat": 50.681444,
+  "lon": 9.682152,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0141-2": {
+  "lat": 50.644884,
+  "lon": 9.682827,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.5
+ },
+ "A7-0142-2": {
+  "lat": 50.637369,
+  "lon": 9.680376,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0143-0": {
+  "lat": 50.633404,
+  "lon": 9.677591,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0144-0": {
+  "lat": 50.628402,
+  "lon": 9.676107,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0145-0": {
+  "lat": 50.624568,
+  "lon": 9.676961,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0146-2": {
+  "lat": 50.590964,
+  "lon": 9.691246,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 4.0
+ },
+ "A7-0147-0": {
+  "lat": 50.604914,
+  "lon": 9.680601,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 4.0
+ },
+ "A7-0148-0": {
+  "lat": 50.572843,
+  "lon": 9.720371,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0149-2": {
+  "lat": 50.534913,
+  "lon": 9.731695,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0150-0": {
+  "lat": 50.529707,
+  "lon": 9.735261,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0151-2": {
+  "lat": 50.527798,
+  "lon": 9.73674,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0152-2": {
+  "lat": 50.526094,
+  "lon": 9.737898,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0153-2": {
+  "lat": 50.524953,
+  "lon": 9.738551,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0154-2": {
+  "lat": 50.478098,
+  "lon": 9.780142,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0155-2": {
+  "lat": 50.460097,
+  "lon": 9.791745,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0156-2": {
+  "lat": 50.457937,
+  "lon": 9.793138,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0157-0": {
+  "lat": 50.376573,
+  "lon": 9.845584,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0158-0": {
+  "lat": 50.371533,
+  "lon": 9.848833,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0159-2": {
+  "lat": 50.340572,
+  "lon": 9.868791,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0160-2": {
+  "lat": 50.337692,
+  "lon": 9.870647,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0161-0": {
+  "lat": 50.324731,
+  "lon": 9.879002,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0162-2": {
+  "lat": 50.280089,
+  "lon": 9.907778,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0163-2": {
+  "lat": 50.275769,
+  "lon": 9.910562,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0164-0": {
+  "lat": 50.231127,
+  "lon": 9.939338,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0165-0": {
+  "lat": 50.227527,
+  "lon": 9.941659,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0166-2": {
+  "lat": 50.173066,
+  "lon": 9.961972,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0167-0": {
+  "lat": 50.168485,
+  "lon": 9.979717,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0168-2": {
+  "lat": 50.168485,
+  "lon": 9.979717,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0169-0": {
+  "lat": 50.159124,
+  "lon": 9.985751,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0170-0": {
+  "lat": 50.153364,
+  "lon": 9.989464,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0171-2": {
+  "lat": 50.111602,
+  "lon": 10.016384,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0172-0": {
+  "lat": 50.097922,
+  "lon": 10.025202,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0173-2": {
+  "lat": 50.092161,
+  "lon": 10.028915,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0174-2": {
+  "lat": 50.087841,
+  "lon": 10.0317,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0175-0": {
+  "lat": 50.043696,
+  "lon": 10.064008,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0176-2": {
+  "lat": 50.041409,
+  "lon": 10.065968,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0177-0": {
+  "lat": 50.033382,
+  "lon": 10.069787,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 73.0
+ },
+ "A7-0178-2": {
+  "lat": 49.981081,
+  "lon": 10.043628,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0179-2": {
+  "lat": 49.975242,
+  "lon": 10.037169,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0180-0": {
+  "lat": 49.890237,
+  "lon": 10.000131,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0181-0": {
+  "lat": 49.878339,
+  "lon": 9.993872,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0182-0": {
+  "lat": 49.873993,
+  "lon": 9.99248,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0183-2": {
+  "lat": 49.986171,
+  "lon": 10.053356,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0184-2": {
+  "lat": 49.819092,
+  "lon": 10.043312,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0185-2": {
+  "lat": 49.809398,
+  "lon": 10.044061,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0186-0": {
+  "lat": 49.771999,
+  "lon": 10.097805,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0187-2": {
+  "lat": 49.740445,
+  "lon": 10.106329,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0188-0": {
+  "lat": 49.685178,
+  "lon": 10.119295,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0189-0": {
+  "lat": 49.679616,
+  "lon": 10.123353,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0190-2": {
+  "lat": 49.636301,
+  "lon": 10.173966,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0191-2": {
+  "lat": 49.623148,
+  "lon": 10.175034,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0192-0": {
+  "lat": 49.608112,
+  "lon": 10.172856,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0193-2": {
+  "lat": 49.559017,
+  "lon": 10.165625,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0194-0": {
+  "lat": 49.545855,
+  "lon": 10.164746,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0195-0": {
+  "lat": 49.536405,
+  "lon": 10.176811,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0196-2": {
+  "lat": 49.490744,
+  "lon": 10.20372,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0197-2": {
+  "lat": null,
+  "lon": null,
+  "coord_source": null,
+  "coord_accuracy": "keine",
+  "grund": "ohne Kilometerangabe"
+ },
+ "A7-0198-0": {
+  "lat": 49.475997,
+  "lon": 10.227209,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0199-0": {
+  "lat": 49.471887,
+  "lon": 10.230417,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0200-2": {
+  "lat": 49.468633,
+  "lon": 10.232506,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0201-0": {
+  "lat": null,
+  "lon": null,
+  "coord_source": null,
+  "coord_accuracy": "keine",
+  "grund": "ohne Kilometerangabe"
+ },
+ "A7-0202-0": {
+  "lat": 49.465387,
+  "lon": 10.234611,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0203-2": {
+  "lat": 49.425367,
+  "lon": 10.257711,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0204-2": {
+  "lat": 49.423827,
+  "lon": 10.256435,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0205-2": {
+  "lat": 49.407851,
+  "lon": 10.245658,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A7-0206-0": {
+  "lat": 49.406898,
+  "lon": 10.245588,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0207-0": {
+  "lat": 49.402702,
+  "lon": 10.244995,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0208-0": {
+  "lat": 49.398145,
+  "lon": 10.243236,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0209-2": {
+  "lat": 49.336325,
+  "lon": 10.218743,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0210-2": {
+  "lat": 49.329022,
+  "lon": 10.210745,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0211-0": {
+  "lat": 49.295153,
+  "lon": 10.215887,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0212-2": {
+  "lat": 49.229811,
+  "lon": 10.212595,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0213-2": {
+  "lat": 49.154176,
+  "lon": 10.265451,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0214-2": {
+  "lat": 49.144952,
+  "lon": 10.264416,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0215-0": {
+  "lat": 49.139831,
+  "lon": 10.262048,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0216-0": {
+  "lat": 49.132078,
+  "lon": 10.260555,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0217-2": {
+  "lat": 49.13041,
+  "lon": 10.26036,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0218-0": {
+  "lat": 49.107907,
+  "lon": 10.224894,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0219-2": {
+  "lat": 49.076981,
+  "lon": 10.200815,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 5.0
+ },
+ "A7-0220-0": {
+  "lat": 49.044524,
+  "lon": 10.18002,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0221-2": {
+  "lat": 49.026451,
+  "lon": 10.194872,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0222-0": {
+  "lat": 48.944093,
+  "lon": 10.19137,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0223-2": {
+  "lat": 48.938841,
+  "lon": 10.193143,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0224-0": {
+  "lat": 48.90269,
+  "lon": 10.183325,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0225-0": {
+  "lat": 48.845959,
+  "lon": 10.19756,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0226-2": {
+  "lat": 48.834165,
+  "lon": 10.206461,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0227-0": {
+  "lat": 48.833545,
+  "lon": 10.207424,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0228-2": {
+  "lat": 48.784877,
+  "lon": 10.212152,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 4.0
+ },
+ "A7-0229-2": {
+  "lat": 48.763776,
+  "lon": 10.206849,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0230-0": {
+  "lat": 48.762962,
+  "lon": 10.206321,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0231-0": {
+  "lat": 48.731138,
+  "lon": 10.199178,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0232-0": {
+  "lat": 48.717047,
+  "lon": 10.208283,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0233-0": {
+  "lat": 48.668688,
+  "lon": 10.227151,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0234-2": {
+  "lat": 48.633287,
+  "lon": 10.219217,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0235-0": {
+  "lat": 48.633287,
+  "lon": 10.219217,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0236-2": {
+  "lat": 48.600228,
+  "lon": 10.193094,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0237-0": {
+  "lat": 48.598431,
+  "lon": 10.191718,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0238-2": {
+  "lat": 48.588762,
+  "lon": 10.18296,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0239-0": {
+  "lat": 48.584012,
+  "lon": 10.177332,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A7-0240-2": {
+  "lat": 48.560174,
+  "lon": 10.131722,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 2.0
+ },
+ "A7-0241-2": {
+  "lat": 48.529165,
+  "lon": 10.086406,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 4.0
+ },
+ "A7-0242-0": {
+  "lat": 48.516083,
+  "lon": 10.081329,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 1.0
+ },
+ "A7-0243-2": {
+  "lat": 48.479468,
+  "lon": 10.104946,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 3.0
+ },
+ "A7-0244-0": {
+  "lat": 48.444788,
+  "lon": 10.11413,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.5
+ },
+ "A7-0245-2": {
+  "lat": 48.392226,
+  "lon": 10.087415,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.5
+ },
+ "A7-0246-0": {
+  "lat": 48.310989,
+  "lon": 10.096145,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 6.5
+ },
+ "A7-0247-0": {
+  "lat": 48.306959,
+  "lon": 10.10031,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 6.5
+ },
+ "A7-0248-0": {
+  "lat": 48.304414,
+  "lon": 10.103335,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 6.5
+ },
+ "A7-0249-2": {
+  "lat": 48.267683,
+  "lon": 10.114676,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 15.0
+ },
+ "A7-0250-2": {
+  "lat": 48.258932,
+  "lon": 10.113995,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 15.0
+ },
+ "A7-0251-0": {
+  "lat": 48.256343,
+  "lon": 10.113805,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 15.0
+ },
+ "A7-0252-2": {
+  "lat": 48.255471,
+  "lon": 10.113756,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 15.0
+ },
+ "A7-0253-0": {
+  "lat": 48.241341,
+  "lon": 10.119339,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 15.0
+ },
+ "A7-0254-2": {
+  "lat": 48.202382,
+  "lon": 10.122333,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 15.0
+ },
+ "A7-0255-2": {
+  "lat": 48.074522,
+  "lon": 10.138389,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.0
+ },
+ "A7-0256-0": {
+  "lat": 48.063797,
+  "lon": 10.139211,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.0
+ },
+ "A7-0257-0": {
+  "lat": 48.054893,
+  "lon": 10.137994,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 7.0
+ },
+ "A7-0258-0": {
+  "lat": 48.028459,
+  "lon": 10.131328,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0259-2": {
+  "lat": 48.01964,
+  "lon": 10.133648,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0260-2": {
+  "lat": 48.01324,
+  "lon": 10.1385,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0261-0": {
+  "lat": 47.977015,
+  "lon": 10.157385,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0262-2": {
+  "lat": 47.970884,
+  "lon": 10.170554,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0263-0": {
+  "lat": 47.977015,
+  "lon": 10.157385,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0264-2": {
+  "lat": 47.947347,
+  "lon": 10.196172,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0265-2": {
+  "lat": 47.909542,
+  "lon": 10.237287,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0266-0": {
+  "lat": 47.907232,
+  "lon": 10.239365,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0267-2": {
+  "lat": 47.866983,
+  "lon": 10.265299,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0268-2": {
+  "lat": 47.862722,
+  "lon": 10.273863,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0269-0": {
+  "lat": 47.84244,
+  "lon": 10.283043,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0270-0": {
+  "lat": 47.831023,
+  "lon": 10.286708,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0271-0": {
+  "lat": 47.777567,
+  "lon": 10.326869,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0272-2": {
+  "lat": 47.700956,
+  "lon": 10.36654,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0273-0": {
+  "lat": 47.674484,
+  "lon": 10.386364,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0274-0": {
+  "lat": 47.659287,
+  "lon": 10.4235,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0275-0": {
+  "lat": 47.650249,
+  "lon": 10.478124,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0276-0": {
+  "lat": 47.647103,
+  "lon": 10.486219,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0277-0": {
+  "lat": 47.644843,
+  "lon": 10.491989,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0278-0": {
+  "lat": 47.643489,
+  "lon": 10.495452,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0279-2": {
+  "lat": 47.643489,
+  "lon": 10.495452,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0280-2": {
+  "lat": 47.674071,
+  "lon": 10.408791,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 59.14
+ },
+ "A7-0281-0": {
+  "lat": 47.641601,
+  "lon": 10.541237,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.86
+ },
+ "A7-0282-2": {
+  "lat": 47.637952,
+  "lon": 10.560173,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.86
+ },
+ "A7-0283-2": {
+  "lat": 47.632847,
+  "lon": 10.569385,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.86
+ },
+ "A7-0284-2": {
+  "lat": 47.628579,
+  "lon": 10.580813,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.86
+ },
+ "A7-0285-0": {
+  "lat": 47.627593,
+  "lon": 10.60937,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.86
+ },
+ "A7-0286-0": {
+  "lat": 47.626977,
+  "lon": 10.645945,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.86
+ },
+ "A7-0287-0": {
+  "lat": 47.611859,
+  "lon": 10.657979,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 16.86
+ },
+ "A71-0000-0": {
+  "lat": 51.401315,
+  "lon": 11.30334,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0001-0": {
+  "lat": 51.395522,
+  "lon": 11.292034,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0002-2": {
+  "lat": 51.362336,
+  "lon": 11.272572,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0003-0": {
+  "lat": 51.354641,
+  "lon": 11.270117,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0004-2": {
+  "lat": 51.35318,
+  "lon": 11.26898,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0005-0": {
+  "lat": 51.346689,
+  "lon": 11.263207,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0006-2": {
+  "lat": 51.292966,
+  "lon": 11.234913,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0007-2": {
+  "lat": 51.257177,
+  "lon": 11.202555,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0008-0": {
+  "lat": 51.248957,
+  "lon": 11.191731,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0009-0": {
+  "lat": 51.241249,
+  "lon": 11.18528,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0010-2": {
+  "lat": 51.188336,
+  "lon": 11.160842,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0011-0": {
+  "lat": 51.182524,
+  "lon": 11.156527,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0012-0": {
+  "lat": 51.173477,
+  "lon": 11.156547,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0013-2": {
+  "lat": 51.168972,
+  "lon": 11.159204,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0014-2": {
+  "lat": 51.140598,
+  "lon": 11.174508,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0015-2": {
+  "lat": 51.136187,
+  "lon": 11.17285,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0016-0": {
+  "lat": 51.124736,
+  "lon": 11.159291,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0017-2": {
+  "lat": 51.125288,
+  "lon": 11.160474,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0018-0": {
+  "lat": 51.122596,
+  "lon": 11.153475,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0019-2": {
+  "lat": 51.096917,
+  "lon": 11.12535,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0020-2": {
+  "lat": 51.089046,
+  "lon": 11.125321,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0021-2": {
+  "lat": 51.080289,
+  "lon": 11.125035,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0022-0": {
+  "lat": 51.057751,
+  "lon": 11.10469,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0023-2": {
+  "lat": 51.03493,
+  "lon": 11.010692,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0024-0": {
+  "lat": 50.99576,
+  "lon": 10.915971,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0025-2": {
+  "lat": 50.987078,
+  "lon": 10.910909,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0026-0": {
+  "lat": 50.987078,
+  "lon": 10.910909,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0027-2": {
+  "lat": 50.983574,
+  "lon": 10.911,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0028-0": {
+  "lat": 50.928726,
+  "lon": 10.953862,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0029-2": {
+  "lat": 50.916611,
+  "lon": 10.944186,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0030-2": {
+  "lat": 50.912388,
+  "lon": 10.94344,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0031-2": {
+  "lat": 50.907575,
+  "lon": 10.943836,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0032-0": {
+  "lat": 50.878407,
+  "lon": 10.987847,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0033-0": {
+  "lat": 50.870805,
+  "lon": 10.994615,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0034-0": {
+  "lat": 50.839536,
+  "lon": 11.010942,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0035-2": {
+  "lat": 50.835465,
+  "lon": 11.010063,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0036-2": {
+  "lat": 50.805307,
+  "lon": 10.998839,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0037-2": {
+  "lat": 50.796602,
+  "lon": 11.000517,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0038-0": {
+  "lat": 50.733761,
+  "lon": 10.985545,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0039-0": {
+  "lat": 50.710617,
+  "lon": 10.946307,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0040-2": {
+  "lat": 50.714531,
+  "lon": 10.925957,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0041-0": {
+  "lat": 50.714531,
+  "lon": 10.925957,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0042-2": {
+  "lat": 50.721525,
+  "lon": 10.864076,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0043-2": {
+  "lat": 50.616543,
+  "lon": 10.594699,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0044-2": {
+  "lat": 50.616235,
+  "lon": 10.583695,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0045-0": {
+  "lat": 50.614788,
+  "lon": 10.568662,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0046-2": {
+  "lat": 50.613708,
+  "lon": 10.566431,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0047-0": {
+  "lat": 50.59791,
+  "lon": 10.513239,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0048-0": {
+  "lat": 50.597211,
+  "lon": 10.502542,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0049-2": {
+  "lat": 50.559105,
+  "lon": 10.474574,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0050-2": {
+  "lat": 50.543397,
+  "lon": 10.478807,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0051-0": {
+  "lat": 50.537699,
+  "lon": 10.475808,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0052-2": {
+  "lat": 50.53502,
+  "lon": 10.475599,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0053-2": {
+  "lat": 50.501824,
+  "lon": 10.443009,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0054-0": {
+  "lat": 50.467531,
+  "lon": 10.453718,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0055-2": {
+  "lat": 50.431835,
+  "lon": 10.42287,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0056-0": {
+  "lat": 50.42876,
+  "lon": 10.401755,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0057-2": {
+  "lat": 50.428743,
+  "lon": 10.387996,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.0
+ },
+ "A71-0058-0": {
+  "lat": 50.428492,
+  "lon": 10.38518,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0059-0": {
+  "lat": 50.42808,
+  "lon": 10.379582,
+  "coord_source": "osm_kilometersteine",
+  "coord_accuracy": "interpoliert",
+  "stuetzpunkt_luecke_km": 0.5
+ },
+ "A71-0060-0": {
+  "lat": 50.424956,
+  "lon": 10.359514,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 24.5
+ },
+ "A71-0061-0": {
+  "lat": 50.423967,
+  "lon": 10.355575,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 24.8
+ },
+ "A71-0062-2": {
+  "lat": 50.398033,
+  "lon": 10.318358,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 28.8
+ },
+ "A71-0063-2": {
+  "lat": 50.388688,
+  "lon": 10.313422,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 29.9
+ },
+ "A71-0064-2": {
+  "lat": 50.38153,
+  "lon": 10.312516,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 30.7
+ },
+ "A71-0065-0": {
+  "lat": 50.357529,
+  "lon": 10.317389,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 33.4
+ },
+ "A71-0066-0": {
+  "lat": 50.354838,
+  "lon": 10.317093,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 33.7
+ },
+ "A71-0067-0": {
+  "lat": 50.353054,
+  "lon": 10.31674,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 33.9
+ },
+ "A71-0068-2": {
+  "lat": 50.312731,
+  "lon": 10.285184,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 39.1
+ },
+ "A71-0069-2": {
+  "lat": 50.307956,
+  "lon": 10.281262,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 39.7
+ },
+ "A71-0070-2": {
+  "lat": 50.301088,
+  "lon": 10.27794,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 40.5
+ },
+ "A71-0071-0": {
+  "lat": 50.27746,
+  "lon": 10.256166,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 43.6
+ },
+ "A71-0072-0": {
+  "lat": 50.274204,
+  "lon": 10.251348,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 44.1
+ },
+ "A71-0073-2": {
+  "lat": 50.238402,
+  "lon": 10.21913,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 49.5
+ },
+ "A71-0074-2": {
+  "lat": 50.232151,
+  "lon": 10.220052,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 50.2
+ },
+ "A71-0075-0": {
+  "lat": 50.223207,
+  "lon": 10.218658,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 51.2
+ },
+ "A71-0076-2": {
+  "lat": 50.182369,
+  "lon": 10.195728,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 56.3
+ },
+ "A71-0077-2": {
+  "lat": 50.174818,
+  "lon": 10.191206,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 57.2
+ },
+ "A71-0078-0": {
+  "lat": 50.171746,
+  "lon": 10.188295,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 57.6
+ },
+ "A71-0079-0": {
+  "lat": 50.164188,
+  "lon": 10.180756,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 58.6
+ },
+ "A71-0080-2": {
+  "lat": 50.130442,
+  "lon": 10.149764,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 39.7
+ },
+ "A71-0081-2": {
+  "lat": 50.117052,
+  "lon": 10.157045,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 41.3
+ },
+ "A71-0082-0": {
+  "lat": 50.117052,
+  "lon": 10.157045,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 41.3
+ },
+ "A71-0083-2": {
+  "lat": 50.112254,
+  "lon": 10.160856,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 41.9
+ },
+ "A71-0084-0": {
+  "lat": 50.085787,
+  "lon": 10.153217,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 45.0
+ },
+ "A71-0085-0": {
+  "lat": 50.080041,
+  "lon": 10.149219,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 45.7
+ },
+ "A71-0086-2": {
+  "lat": 50.040936,
+  "lon": 10.137367,
+  "coord_source": "osm_weitergezaehlt",
+  "coord_accuracy": "grob",
+  "stuetzpunkt_luecke_km": 50.4
+ }
+}
