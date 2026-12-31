@@ -2,7 +2,7 @@
 
 Interaktive Deutschlandkarte der touristischen Unterrichtungstafeln (braune Schilder) an deutschen Autobahnen. Daten aus Wikipedia, Wikidata und OpenStreetMap.
 
-**Status:** Pilot mit A 7 und A 71 im Aufbau.
+**Status:** Pilot mit A 7 und A 71. Karte: https://svother.github.io/braune-schilder/
 
 ## Wie es funktioniert
 
