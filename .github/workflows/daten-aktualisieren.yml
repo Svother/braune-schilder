@@ -1,0 +1,48 @@
+# GitHub Actions: Datenlauf auf Knopfdruck.
+# Startet unter "Actions" > "Daten aktualisieren" > "Run workflow".
+# GitHub leiht dafür einen frischen Linux-Rechner, führt die Schritte unten
+# aus und committet die erzeugten Dateien zurück ins Repo.
+
+name: Daten aktualisieren
+
+on:
+  workflow_dispatch:
+    inputs:
+      autobahnen:
+        description: "Autobahnen, kommagetrennt (leer = alle)"
+        default: "A 7,A 71"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  daten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Repo auschecken
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Wikipedia-Listen einlesen
+        run: python scripts/fetch_lists.py --autobahnen "${{ inputs.autobahnen }}"
+
+      - name: Ergebnis committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen an den Daten."
+          else
+            git commit -m "Daten aktualisiert: ${{ inputs.autobahnen }}"
+            git push
+          fi
