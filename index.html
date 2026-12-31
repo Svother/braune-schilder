@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Braune Schilder · Touristische Unterrichtungstafeln an deutschen Autobahnen</title>
+  <meta name="description" content="Interaktive Karte der braunen Hinweisschilder (touristische Unterrichtungstafeln) an deutschen Autobahnen, mit Erklärungen und Links zu den Sehenswürdigkeiten.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="leiste">
+    <div class="titel">
+      <span class="logo" aria-hidden="true"></span>
+      <div>
+        <h1>Braune Schilder</h1>
+        <p id="zaehler">Lade Daten …</p>
+      </div>
+    </div>
+    <div class="aktionen">
+      <button id="btn-filter" class="knopf" aria-expanded="false" aria-controls="filter">Filter</button>
+      <button id="btn-info" class="knopf knopf-leise" aria-controls="info">Info</button>
+    </div>
+  </header>
+
+  <main id="karte" aria-label="Karte"></main>
+
+  <aside id="filter" class="panel" hidden>
+    <div class="panel-kopf">
+      <h2>Filter</h2>
+      <button class="schliessen" data-schliesst="filter" aria-label="Filter schließen">×</button>
+    </div>
+    <section>
+      <h3>Autobahn</h3>
+      <div id="f-autobahn" class="chips"></div>
+    </section>
+    <section>
+      <h3>Kategorie</h3>
+      <div id="f-kategorie" class="liste"></div>
+    </section>
+    <section>
+      <label class="schalter"><input type="checkbox" id="f-unesco"> nur UNESCO-Welterbe</label>
+      <label class="schalter"><input type="checkbox" id="f-ziele" checked> Zielorte anzeigen</label>
+    </section>
+    <button id="f-reset" class="knopf knopf-leise breit">Alle Filter zurücksetzen</button>
+  </aside>
+
+  <aside id="info" class="panel" hidden>
+    <div class="panel-kopf">
+      <h2>Über diese Karte</h2>
+      <button class="schliessen" data-schliesst="info" aria-label="Info schließen">×</button>
+    </div>
+    <p>Die braunen Schilder an der Autobahn heißen offiziell <em>touristische Unterrichtungstafeln</em> (Zeichen 386.3). Sie weisen auf Sehenswürdigkeiten in der Nähe hin.</p>
+    <h3>Legende</h3>
+    <p class="legende"><span class="punkt punkt-schild"></span> Standort des Schilds</p>
+    <p class="legende"><span class="punkt punkt-ziel"></span> Beworbenes Ziel</p>
+    <h3>Wie genau sind die Standorte?</h3>
+    <p>Wikipedia nennt pro Schild nur Kilometer und Fahrtrichtung. Die Position wird über die Kilometersteine aus OpenStreetMap berechnet. <strong>Genau</strong> heißt: meist auf wenige hundert Meter. <strong>Ungefähr</strong> heißt: wenige Kilometer Abweichung möglich.</p>
+    <h3>Quellen</h3>
+    <ul>
+      <li>Schilder und Erklärtexte: <a href="https://de.wikipedia.org/wiki/Liste_der_Listen_der_Unterrichtungstafeln_in_Deutschland" target="_blank" rel="noopener">Wikipedia</a>, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+      <li>Zielorte und Kategorien: <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0)</li>
+      <li>Karte und Kilometersteine: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a> (ODbL)</li>
+    </ul>
+    <p id="stand" class="klein"></p>
+    <p class="klein"><a href="https://github.com/Svother/braune-schilder" target="_blank" rel="noopener">Quellcode auf GitHub</a></p>
+  </aside>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

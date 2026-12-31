@@ -1,0 +1,252 @@
+/* Braune Schilder: Karte der touristischen Unterrichtungstafeln.
+ * Lädt data/signs.json und zeigt Schilder (braun) und Zielorte (grün).
+ * Kein Build-Schritt: reines JavaScript mit Leaflet und Leaflet.markercluster.
+ */
+(function () {
+  "use strict";
+
+  const karte = L.map("karte", { preferCanvas: true, zoomControl: true })
+    .setView([51.2, 10.3], 6);
+
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18,
+    attribution:
+      '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' +
+      'Daten: <a href="https://de.wikipedia.org">Wikipedia</a> (CC BY-SA), ' +
+      '<a href="https://www.wikidata.org">Wikidata</a>',
+  }).addTo(karte);
+
+  const schildGruppe = L.markerClusterGroup({
+    showCoverageOnHover: false,
+    maxClusterRadius: 45,
+    spiderfyOnMaxZoom: true,
+    iconCreateFunction: (c) => {
+      const n = c.getChildCount();
+      const groesse = n < 10 ? 30 : n < 50 ? 36 : 42;
+      return L.divIcon({
+        html: String(n),
+        className: "cluster",
+        iconSize: [groesse, groesse],
+      });
+    },
+  }).addTo(karte);
+  const zielGruppe = L.layerGroup().addTo(karte);
+  const verbindung = L.layerGroup().addTo(karte);
+
+  const zustand = { autobahnen: new Set(), kategorien: new Set(), unesco: false, ziele: true };
+  let daten = null;
+
+  // ---------- Hilfen ----------
+
+  function esc(text) {
+    return String(text ?? "").replace(/[&<>"']/g, (z) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[z]));
+  }
+
+  function kmText(km) {
+    return km == null ? "ohne Kilometerangabe" : "km " + km.toLocaleString("de-DE", { minimumFractionDigits: 1 });
+  }
+
+  function schildIcon(t) {
+    return L.divIcon({
+      className: "schild-marker" + (t.coord_accuracy === "grob" ? " ungefaehr" : ""),
+      iconSize: [14, 11],
+    });
+  }
+
+  // ---------- Popups ----------
+
+  function schildPopup(t) {
+    const z = t.ziel;
+    const zeilen = [];
+    zeilen.push(`<div class="tafel">${t.text.map(esc).join("<br>")}</div>`);
+    zeilen.push(`<p class="meta">${esc(t.autobahn)} · ${kmText(t.km)} · Richtung ${esc(t.richtung)}</p>`);
+    if (t.coord_accuracy === "grob") {
+      zeilen.push('<p class="hinweis">Standort ungefähr berechnet, Abweichung von einigen Kilometern möglich.</p>');
+    }
+    if (z) {
+      if (z.erklaerung) {
+        zeilen.push(`<p class="erklaerung">${esc(z.erklaerung)}</p>`);
+        zeilen.push(`<p class="quelle">Text: <a href="${esc(z.wikipedia)}" target="_blank" rel="noopener">Wikipedia, „${esc(z.artikel)}“</a>, CC BY-SA 4.0</p>`);
+      }
+      const links = [];
+      if (z.lat != null) links.push(`<button class="ziel-knopf" data-ziel="${esc(t.id)}">Ziel auf der Karte</button>`);
+      links.push(`<a href="${esc(z.wikipedia)}" target="_blank" rel="noopener">Wikipedia</a>`);
+      if (z.website) links.push(`<a href="${esc(z.website)}" target="_blank" rel="noopener">Website</a>`);
+      links.push(`<a href="${esc(z.google_maps)}" target="_blank" rel="noopener">Google Maps</a>`);
+      zeilen.push(`<div class="links">${links.join("")}</div>`);
+    } else {
+      zeilen.push('<p class="meta">Zu diesem Schild gibt es keinen verlinkten Wikipedia-Artikel.</p>');
+    }
+    return zeilen.join("");
+  }
+
+  function zielPopup(z, tafeln) {
+    const autobahnen = [...new Set(tafeln.map((t) => t.autobahn))].join(", ");
+    return `<p><strong>${esc(z.artikel)}</strong></p>` +
+      (z.erklaerung ? `<p class="erklaerung">${esc(z.erklaerung)}</p>` : "") +
+      `<p class="meta">Beworben auf ${tafeln.length} Schild${tafeln.length === 1 ? "" : "ern"} an der ${esc(autobahnen)}</p>` +
+      `<div class="links"><a href="${esc(z.wikipedia)}" target="_blank" rel="noopener">Wikipedia</a>` +
+      (z.website ? `<a href="${esc(z.website)}" target="_blank" rel="noopener">Website</a>` : "") +
+      `<a href="${esc(z.google_maps)}" target="_blank" rel="noopener">Google Maps</a></div>`;
+  }
+
+  function verbindungZeigen(t) {
+    verbindung.clearLayers();
+    if (!t.ziel || t.ziel.lat == null) return;
+    L.polyline([[t.lat, t.lon], [t.ziel.lat, t.ziel.lon]], {
+      color: "#1f6b4f", weight: 2.5, dashArray: "6 6", interactive: false,
+    }).addTo(verbindung);
+  }
+
+  // ---------- Filter ----------
+
+  function passt(t) {
+    return zustand.autobahnen.has(t.autobahn) &&
+      zustand.kategorien.has(t.kategorie) &&
+      (!zustand.unesco || t.unesco);
+  }
+
+  function zeichnen() {
+    schildGruppe.clearLayers();
+    zielGruppe.clearLayers();
+    verbindung.clearLayers();
+    const sichtbar = daten.tafeln.filter((t) => t.lat != null && passt(t));
+    const marker = sichtbar.map((t) => {
+      const m = L.marker([t.lat, t.lon], { icon: schildIcon(t), title: t.text.join(" ") });
+      m.bindPopup(() => schildPopup(t), { maxWidth: 320, autoPanPaddingTopLeft: [10, 70] });
+      m.on("popupopen", () => verbindungZeigen(t));
+      m.on("popupclose", () => verbindung.clearLayers());
+      m.tafel = t;
+      return m;
+    });
+    schildGruppe.addLayers(marker);
+
+    if (zustand.ziele) {
+      const proZiel = new Map();
+      for (const t of sichtbar) {
+        if (!t.ziel || t.ziel.lat == null) continue;
+        const schluessel = t.ziel.artikel;
+        if (!proZiel.has(schluessel)) proZiel.set(schluessel, { ziel: t.ziel, tafeln: [] });
+        proZiel.get(schluessel).tafeln.push(t);
+      }
+      for (const { ziel, tafeln } of proZiel.values()) {
+        L.circleMarker([ziel.lat, ziel.lon], {
+          radius: 6, color: "#fff", weight: 2, fillColor: "#1f6b4f", fillOpacity: 1,
+        }).bindPopup(zielPopup(ziel, tafeln), { maxWidth: 300 }).addTo(zielGruppe);
+      }
+    }
+    const gesamt = daten.tafeln.length;
+    document.getElementById("zaehler").textContent =
+      sichtbar.length === gesamt ? `${gesamt} Schilder` : `${sichtbar.length} von ${gesamt} Schildern`;
+    const leer = document.querySelector(".leer");
+    if (sichtbar.length === 0 && !leer) {
+      document.body.insertAdjacentHTML("beforeend", '<div class="leer">Keine Schilder für diese Filter.</div>');
+    } else if (sichtbar.length > 0 && leer) {
+      leer.remove();
+    }
+  }
+
+  function filterAufbauen() {
+    const autobahnen = [...new Set(daten.tafeln.map((t) => t.autobahn))]
+      .sort((a, b) => parseInt(a.slice(2)) - parseInt(b.slice(2)));
+    const fa = document.getElementById("f-autobahn");
+    fa.innerHTML = autobahnen.map((a) =>
+      `<label class="chip"><input type="checkbox" value="${esc(a)}" checked>${esc(a)}</label>`).join("");
+    autobahnen.forEach((a) => zustand.autobahnen.add(a));
+
+    const anzahl = {};
+    daten.tafeln.forEach((t) => { anzahl[t.kategorie] = (anzahl[t.kategorie] || 0) + 1; });
+    const fk = document.getElementById("f-kategorie");
+    fk.innerHTML = Object.entries(daten.kategorien)
+      .filter(([k]) => anzahl[k])
+      .map(([k, name]) =>
+        `<label><input type="checkbox" value="${esc(k)}" checked>${esc(name)}<span class="anzahl">${anzahl[k]}</span></label>`)
+      .join("");
+    Object.keys(daten.kategorien).forEach((k) => zustand.kategorien.add(k));
+
+    fa.addEventListener("change", (e) => {
+      e.target.checked ? zustand.autobahnen.add(e.target.value) : zustand.autobahnen.delete(e.target.value);
+      zeichnen();
+    });
+    fk.addEventListener("change", (e) => {
+      e.target.checked ? zustand.kategorien.add(e.target.value) : zustand.kategorien.delete(e.target.value);
+      zeichnen();
+    });
+    document.getElementById("f-unesco").addEventListener("change", (e) => {
+      zustand.unesco = e.target.checked; zeichnen();
+    });
+    document.getElementById("f-ziele").addEventListener("change", (e) => {
+      zustand.ziele = e.target.checked; zeichnen();
+    });
+    document.getElementById("f-reset").addEventListener("click", () => {
+      document.querySelectorAll("#filter input[type=checkbox]").forEach((i) => {
+        i.checked = i.id !== "f-unesco";
+      });
+      autobahnen.forEach((a) => zustand.autobahnen.add(a));
+      Object.keys(daten.kategorien).forEach((k) => zustand.kategorien.add(k));
+      zustand.unesco = false; zustand.ziele = true;
+      zeichnen();
+    });
+  }
+
+  // ---------- Panels ----------
+
+  function panelUmschalten(id, offen) {
+    const panel = document.getElementById(id);
+    const andere = id === "filter" ? "info" : "filter";
+    if (offen === undefined) offen = panel.hidden;
+    panel.hidden = !offen;
+    if (offen) document.getElementById(andere).hidden = true;
+    document.getElementById("btn-filter").setAttribute("aria-expanded", String(!document.getElementById("filter").hidden));
+  }
+  document.getElementById("btn-filter").addEventListener("click", () => panelUmschalten("filter"));
+  document.getElementById("btn-info").addEventListener("click", () => panelUmschalten("info"));
+  document.querySelectorAll("[data-schliesst]").forEach((b) =>
+    b.addEventListener("click", () => panelUmschalten(b.dataset.schliesst, false)));
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { panelUmschalten("filter", false); panelUmschalten("info", false); }
+  });
+
+  // "Ziel auf der Karte" im Schild-Popup
+  karte.on("popupopen", (e) => {
+    const knopf = e.popup.getElement().querySelector("[data-ziel]");
+    if (!knopf) return;
+    knopf.addEventListener("click", () => {
+      const t = daten.tafeln.find((x) => x.id === knopf.dataset.ziel);
+      if (!t) return;
+      karte.closePopup();
+      verbindungZeigen(t);
+      karte.fitBounds(L.latLngBounds([[t.lat, t.lon], [t.ziel.lat, t.ziel.lon]]), {
+        padding: [60, 60], maxZoom: 13,
+      });
+      L.popup({ maxWidth: 300 })
+        .setLatLng([t.ziel.lat, t.ziel.lon])
+        .setContent(zielPopup(t.ziel, [t]))
+        .openOn(karte);
+      verbindungZeigen(t);
+    });
+  });
+
+  // ---------- Start ----------
+
+  fetch("data/signs.json")
+    .then((r) => {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    })
+    .then((json) => {
+      daten = json;
+      filterAufbauen();
+      zeichnen();
+      const bereiche = daten.tafeln.filter((t) => t.lat != null).map((t) => [t.lat, t.lon]);
+      if (bereiche.length) karte.fitBounds(bereiche, { padding: [20, 20] });
+      document.getElementById("stand").textContent =
+        "Datenstand: " + new Date(daten.stand).toLocaleDateString("de-DE") +
+        " · Wikipedia-Version: " + daten.quellen.map((q) => q.revid).join(", ");
+    })
+    .catch((fehler) => {
+      document.getElementById("zaehler").textContent = "Daten konnten nicht geladen werden";
+      console.error(fehler);
+    });
+})();
