@@ -38,6 +38,12 @@ jobs:
       - name: Schildstandorte berechnen (OpenStreetMap)
         run: python scripts/locate.py
 
+      - name: Ziele anreichern (Wikipedia und Wikidata)
+        run: python scripts/enrich.py
+
+      - name: Zusammenführen und Qualitätsbericht
+        run: python scripts/build.py
+
       - name: Ergebnis committen
         run: |
           git config user.name "github-actions[bot]"
