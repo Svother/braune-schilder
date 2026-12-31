@@ -35,6 +35,9 @@ jobs:
       - name: Wikipedia-Listen einlesen
         run: python scripts/fetch_lists.py --autobahnen "${{ inputs.autobahnen }}"
 
+      - name: Schildstandorte berechnen (OpenStreetMap)
+        run: python scripts/locate.py
+
       - name: Ergebnis committen
         run: |
           git config user.name "github-actions[bot]"

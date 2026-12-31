@@ -26,11 +26,11 @@ data/report.md                  Qualitätsbericht des letzten Datenlaufs
 ## Datenquellen und Koordinaten
 
 1. **Tafeln:** de.wikipedia.org, "Liste der Unterrichtungstafeln in Deutschland an den Autobahnen A Nxx", abgerufen über die MediaWiki-API (`action=parse`, eigener User-Agent, Pausen zwischen Anfragen). Die API liefert das von Wikipedia gerenderte HTML mit aufgelösten Vorlagen, das robuster zu zerlegen ist als roher Wikitext. Kein Scraping der normalen Webseite.
-2. **Schildstandort:** Die Listen enthalten keine Koordinaten, nur Kilometer und Fahrtrichtung. Position wird entlang der OSM-Autobahngeometrie interpoliert, Stützpunkte sind Anschlussstellen mit bekanntem Kilometer. Rückfallebene: nächste Anschlussstelle.
+2. **Schildstandort:** Die Listen enthalten keine Koordinaten, nur Kilometer und Fahrtrichtung. Die Kilometer folgen der amtlichen Betriebskilometrierung, die an Landesgrenzen springt. Stützpunkte sind deshalb die OSM-Kilometersteine (`highway=milestone`, `distance=*`), die dieselbe Zählung tragen. `scripts/locate.py` interpoliert zwischen zwei Steinen (bei großen Lücken entlang der Autobahngeometrie), wählt bei doppelten Kilometerwerten per Viterbi-Pfadsuche die zur Listenreihenfolge passende Variante und zählt am Ende erfasster Abschnitte vom letzten Stein weiter.
 3. **Zielstandort, Kategorie, Website:** Wikidata über den in der Liste verlinkten Artikel.
 4. **Erklärtext:** Einleitung des verlinkten Wikipedia-Artikels, gekürzt auf 2-3 Sätze.
 
-Jede Tafel speichert `coord_source` und `coord_accuracy` (`interpoliert`, `grob`, `keine`). Wikidata-Zielkoordinaten werden **nie** als Schildstandort verwendet.
+Jede Tafel speichert `coord_source` und `coord_accuracy` (`interpoliert` bei Steinlücke bis 3 km, sonst `grob`, oder `keine`). Wikidata-Zielkoordinaten werden **nie** als Schildstandort verwendet.
 
 ## Kategorien
 
