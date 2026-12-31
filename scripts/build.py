@@ -42,10 +42,10 @@ STICHWOERTER = [
                               r"panorama|grenze 1945"),
     ("technik_industrie", r"bergbahn|bahn\b|eisenbahn|bergwerk|brücke|bergbau|mühle|"
                           r"industrie|talsperre|kraftwerk|sternwarte|modellbahn|erdöl|ps-speicher|"
-                          r"saline|hütte"),
+                          r"saline|hütte|fabrik|werk\b|fagus"),
     ("natur_landschaft", r"naturpark|biosphären|nationalpark|gebirge|\bberg\b|see\b|tal\b|"
                          r"fluss|landschaft|naturschutz|wald|höhle|moor|heide|insel|geopark|"
-                         r"nordsee|ostsee|küste|harz|rhön|seenplatte|förde"),
+                         r"nordsee|ostsee|küste|harz|rhön|seenplatte|förde|bergpark|landschaftspark|garten|ried"),
     ("historische_staedte", r"stadt|altstadt|stadtkern|fachwerk|kurort|gemeinde|ortsteil|"
                             r"dorf|\bbad\b|hansestadt|marktgemeinde"),
     ("regionen_ferienstrassen", r"region|landkreis|ferienstraße|straße der|route|weinland|"
@@ -95,6 +95,28 @@ def kurztext(einleitung, max_saetze=3, max_zeichen=420):
     return ergebnis
 
 
+GENERISCHE_LINKS = {"UNESCO", "UNESCO-Welterbe", "Welterbe", "Deutschland",
+                    "Biosphärenreservat", "Naturpark", "Nationalpark"}
+
+
+def ziel_waehlen(t, ziele):
+    """Wählt unter den Links einer Tafel den, der am besten zum Tafeltext passt.
+
+    Allgemeine Links wie "UNESCO" werden übergangen. Sonst gewinnt der Link,
+    dessen Wörter am häufigsten im Tafeltext vorkommen; bei Gleichstand der erste.
+    """
+    woerter = set(re.findall(r"\w{4,}", " ".join(t["text"]).lower()))
+    beste, beste_wert = None, -1
+    for link in t["links"]:
+        daten = ziele.get(link)
+        if not daten or link in GENERISCHE_LINKS or daten["artikel"] in GENERISCHE_LINKS:
+            continue
+        treffer = len(woerter & set(re.findall(r"\w{4,}", link.lower())))
+        if treffer > beste_wert:
+            beste, beste_wert = daten, treffer
+    return beste
+
+
 def wiki_url(artikel):
     return "https://de.wikipedia.org/wiki/" + quote(artikel.replace(" ", "_"))
 
@@ -110,7 +132,7 @@ def main():
             continue
         pos = positionen.get(t["id"], {})
         volltext = " ".join(t["text"])
-        ziel_daten = next((ziele[l] for l in t["links"] if ziele.get(l)), None)
+        ziel_daten = ziel_waehlen(t, ziele)
         ist_ein = ziel_daten["ist_ein"] if ziel_daten else []
         kat = kategorie(ist_ein, volltext)
 
@@ -146,7 +168,7 @@ def main():
             "coord_source": pos.get("coord_source"),
             "coord_accuracy": pos.get("coord_accuracy", "keine"),
             "kategorie": kat,
-            "unesco": bool(re.search(r"unesco|welterbe", volltext, re.IGNORECASE)
+            "unesco": bool(re.search(r"welterbe|weltkulturerbe|weltnaturerbe", volltext, re.IGNORECASE)
                            or (ziel_daten and ziel_daten["unesco"])),
             "ziel": ziel,
         })
