@@ -49,7 +49,8 @@
   const zielGruppe = L.layerGroup().addTo(karte);
   const verbindung = L.layerGroup().addTo(karte);
 
-  const zustand = { autobahnen: new Set(), kategorien: new Set(), unesco: false, ziele: true };
+  const zustand = { autobahnen: new Set(), kategorien: new Set(), unesco: false, ziele: true, einfach: true };
+  const doppelt = new Set(); // IDs der ausgeblendeten Gegenstücke
   let daten = null;
 
   // ---------- Hilfen ----------
@@ -70,6 +71,45 @@
     });
   }
 
+  // ---------- Doppelte Schilder ----------
+  // Viele Schilder stehen in beiden Fahrtrichtungen. Wir paaren sie und behalten
+  // das Schild in Fahrtrichtung Norden (bei West-Ost-Autobahnen: Osten).
+
+  const GEGENRICHTUNG = { "Süden": "Norden", "Westen": "Osten" };
+  const DOPPEL_MAX_KM = 30;
+
+  function textSchluessel(t) {
+    return t.text.join(" ").toLowerCase().replace(/[^a-zäöüß0-9]+/g, "");
+  }
+
+  function abstandKm(a, b) {
+    return L.latLng(a.lat, a.lon).distanceTo(L.latLng(b.lat, b.lon)) / 1000;
+  }
+
+  function doppelteErmitteln() {
+    const behalten = daten.tafeln.filter((t) => Object.values(GEGENRICHTUNG).includes(t.richtung));
+    const gepaart = new Set();
+    for (const t of daten.tafeln) {
+      const ziel = GEGENRICHTUNG[t.richtung];
+      if (!ziel) continue;
+      const kandidaten = behalten.filter((n) =>
+        n.autobahn === t.autobahn && n.richtung === ziel && !gepaart.has(n.id) &&
+        (textSchluessel(n) === textSchluessel(t) ||
+         (n.ziel && t.ziel && n.ziel.artikel === t.ziel.artikel)));
+      let bester = null, besterAbstand = Infinity;
+      for (const n of kandidaten) {
+        const d = (n.lat != null && t.lat != null) ? abstandKm(n, t)
+          : (n.km != null && t.km != null ? Math.abs(n.km - t.km) : Infinity);
+        if (d <= DOPPEL_MAX_KM && d < besterAbstand) { bester = n; besterAbstand = d; }
+      }
+      if (bester) {
+        gepaart.add(bester.id);
+        doppelt.add(t.id);
+        bester.gegenstueck = t;
+      }
+    }
+  }
+
   // ---------- Popups ----------
 
   function schildPopup(t) {
@@ -77,6 +117,10 @@
     const zeilen = [];
     zeilen.push(`<div class="tafel">${t.text.map(esc).join("<br>")}</div>`);
     zeilen.push(`<p class="meta">${esc(t.autobahn)} · ${kmText(t.km)} · Richtung ${esc(t.richtung)}</p>`);
+    if (zustand.einfach && t.gegenstueck) {
+      const g = t.gegenstueck;
+      zeilen.push(`<p class="meta">Steht auch in Richtung ${esc(g.richtung)} (${kmText(g.km)}).</p>`);
+    }
     if (t.coord_accuracy === "grob") {
       zeilen.push('<p class="hinweis">Standort ungefähr berechnet, Abweichung von einigen Kilometern möglich.</p>');
     }
@@ -131,7 +175,8 @@
   function passt(t) {
     return zustand.autobahnen.has(t.autobahn) &&
       zustand.kategorien.has(t.kategorie) &&
-      (!zustand.unesco || t.unesco);
+      (!zustand.unesco || t.unesco) &&
+      (!zustand.einfach || !doppelt.has(t.id));
   }
 
   function zeichnen() {
@@ -163,7 +208,7 @@
         }).bindPopup(zielPopup(ziel, tafeln), { maxWidth: 300 }).addTo(zielGruppe);
       }
     }
-    const gesamt = daten.tafeln.length;
+    const gesamt = daten.tafeln.length - (zustand.einfach ? doppelt.size : 0);
     document.getElementById("zaehler").textContent =
       sichtbar.length === gesamt ? `${gesamt} Schilder` : `${sichtbar.length} von ${gesamt} Schildern`;
     const leer = document.querySelector(".leer");
@@ -206,13 +251,16 @@
     document.getElementById("f-ziele").addEventListener("change", (e) => {
       zustand.ziele = e.target.checked; zeichnen();
     });
+    document.getElementById("f-einfach").addEventListener("change", (e) => {
+      zustand.einfach = e.target.checked; zeichnen();
+    });
     document.getElementById("f-reset").addEventListener("click", () => {
       document.querySelectorAll("#filter input[type=checkbox]").forEach((i) => {
         i.checked = i.id !== "f-unesco";
       });
       autobahnen.forEach((a) => zustand.autobahnen.add(a));
       Object.keys(daten.kategorien).forEach((k) => zustand.kategorien.add(k));
-      zustand.unesco = false; zustand.ziele = true;
+      zustand.unesco = false; zustand.ziele = true; zustand.einfach = true;
       zeichnen();
     });
   }
@@ -264,6 +312,7 @@
     })
     .then((json) => {
       daten = json;
+      doppelteErmitteln();
       filterAufbauen();
       zeichnen();
       document.getElementById("stand").textContent =
