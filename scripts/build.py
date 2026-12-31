@@ -152,6 +152,7 @@ def main():
                 "wikipedia": wiki_url(ziel_daten["artikel"]),
                 "website": ziel_daten["website"],
                 "erklaerung": kurztext(ziel_daten["einleitung"]),
+                "bild": ziel_daten.get("bild"),
                 "lat": punkt[0] if punkt else None,
                 "lon": punkt[1] if punkt else None,
                 "google_maps": "https://www.google.com/maps/search/?api=1&query="
@@ -194,6 +195,7 @@ def bericht_schreiben(tafeln):
         mit_ziel = sum(1 for t in teil if t["ziel"])
         mit_punkt = sum(1 for t in teil if t["ziel"] and t["ziel"]["lat"] is not None)
         mit_text = sum(1 for t in teil if t["ziel"] and t["ziel"]["erklaerung"])
+        mit_bild = sum(1 for t in teil if t["ziel"] and t["ziel"].get("bild"))
         zeilen += [
             f"## {ab}", "",
             "| Kennzahl | Wert |", "|---|---|",
@@ -204,6 +206,7 @@ def bericht_schreiben(tafeln):
             f"| mit Wikipedia-Artikel | {mit_ziel} |",
             f"| mit Erklärtext | {mit_text} |",
             f"| mit Zielpunkt auf der Karte | {mit_punkt} |",
+            f"| mit Foto | {mit_bild} |",
             f"| UNESCO-Welterbe | {sum(t['unesco'] for t in teil)} |",
             "",
             "Kategorien: " + ", ".join(f"{KATEGORIEN[k]} {n}" for k, n in kat.most_common()),
