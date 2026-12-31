@@ -5,8 +5,24 @@
 (function () {
   "use strict";
 
-  const karte = L.map("karte", { preferCanvas: true, zoomControl: true })
-    .setView([51.2, 10.3], 6);
+  // Kartenausschnitt auf Deutschland begrenzen
+  const DEUTSCHLAND = L.latLngBounds([47.2, 5.8], [55.1, 15.1]);
+  const RAND = L.latLngBounds([46.6, 4.8], [55.6, 16.1]);
+
+  const karte = L.map("karte", {
+    preferCanvas: true,
+    zoomControl: true,
+    maxBounds: RAND,
+    maxBoundsViscosity: 1.0,
+    zoomSnap: 0.5,
+  }).fitBounds(DEUTSCHLAND);
+
+  // Weiter herauszoomen als "ganz Deutschland passt aufs Display" geht nicht
+  function mindestZoom() {
+    karte.setMinZoom(Math.max(4, karte.getBoundsZoom(DEUTSCHLAND, false) - 0.5));
+  }
+  mindestZoom();
+  window.addEventListener("resize", mindestZoom);
 
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 18,
@@ -239,8 +255,6 @@
       daten = json;
       filterAufbauen();
       zeichnen();
-      const bereiche = daten.tafeln.filter((t) => t.lat != null).map((t) => [t.lat, t.lon]);
-      if (bereiche.length) karte.fitBounds(bereiche, { padding: [20, 20] });
       document.getElementById("stand").textContent =
         "Datenstand: " + new Date(daten.stand).toLocaleDateString("de-DE") +
         " · Wikipedia-Version: " + daten.quellen.map((q) => q.revid).join(", ");
