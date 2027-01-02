@@ -142,6 +142,17 @@
     return zeilen.join("");
   }
 
+  // Popups nie höher als der sichtbare Kartenbereich, sonst rutschen sie unter die Kopfleiste
+  function popupOptionen() {
+    const hoehe = document.getElementById("karte").clientHeight;
+    return {
+      maxWidth: 320,
+      maxHeight: Math.max(220, hoehe - 90),
+      autoPanPaddingTopLeft: [10, 20],
+      autoPanPaddingBottomRight: [10, 20],
+    };
+  }
+
   function bildHtml(z) {
     const b = z.bild;
     if (!b) return "";
@@ -186,7 +197,7 @@
     const sichtbar = daten.tafeln.filter((t) => t.lat != null && passt(t));
     const marker = sichtbar.map((t) => {
       const m = L.marker([t.lat, t.lon], { icon: schildIcon(t), title: t.text.join(" ") });
-      m.bindPopup(() => schildPopup(t), { maxWidth: 320, autoPanPaddingTopLeft: [10, 70] });
+      m.bindPopup(() => schildPopup(t), popupOptionen());
       m.on("popupopen", () => verbindungZeigen(t));
       m.on("popupclose", () => verbindung.clearLayers());
       m.tafel = t;
@@ -205,10 +216,11 @@
       for (const { ziel, tafeln } of proZiel.values()) {
         L.circleMarker([ziel.lat, ziel.lon], {
           radius: 6, color: "#fff", weight: 2, fillColor: "#1f6b4f", fillOpacity: 1,
-        }).bindPopup(zielPopup(ziel, tafeln), { maxWidth: 300 }).addTo(zielGruppe);
+        }).bindPopup(zielPopup(ziel, tafeln), popupOptionen()).addTo(zielGruppe);
       }
     }
-    const gesamt = daten.tafeln.length - (zustand.einfach ? doppelt.size : 0);
+    // Gezählt werden nur Schilder mit Position, also die, die auf der Karte erscheinen können
+    const gesamt = daten.tafeln.filter((t) => t.lat != null && (!zustand.einfach || !doppelt.has(t.id))).length;
     document.getElementById("zaehler").textContent =
       sichtbar.length === gesamt ? `${gesamt} Schilder` : `${sichtbar.length} von ${gesamt} Schildern`;
     const leer = document.querySelector(".leer");
@@ -295,7 +307,7 @@
       karte.fitBounds(L.latLngBounds([[t.lat, t.lon], [t.ziel.lat, t.ziel.lon]]), {
         padding: [60, 60], maxZoom: 13,
       });
-      L.popup({ maxWidth: 300 })
+      L.popup(popupOptionen())
         .setLatLng([t.ziel.lat, t.ziel.lon])
         .setContent(zielPopup(t.ziel, [t]))
         .openOn(karte);
