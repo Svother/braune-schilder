@@ -219,6 +219,18 @@
         }).bindPopup(zielPopup(ziel, tafeln), popupOptionen()).addTo(zielGruppe);
       }
     }
+    // Zahlen im Kategoriefilter: Schilder der gewählten Autobahnen, ohne ausgeblendete Doppelte
+    const proKategorie = {};
+    daten.tafeln.forEach((t) => {
+      if (t.lat == null || !zustand.autobahnen.has(t.autobahn)) return;
+      if (zustand.einfach && doppelt.has(t.id)) return;
+      if (zustand.unesco && !t.unesco) return;
+      proKategorie[t.kategorie] = (proKategorie[t.kategorie] || 0) + 1;
+    });
+    document.querySelectorAll("[data-kat]").forEach((el) => {
+      el.textContent = proKategorie[el.dataset.kat] || 0;
+    });
+
     // Gezählt werden nur Schilder mit Position, also die, die auf der Karte erscheinen können
     const gesamt = daten.tafeln.filter((t) => t.lat != null && (!zustand.einfach || !doppelt.has(t.id))).length;
     document.getElementById("zaehler").textContent =
@@ -239,13 +251,12 @@
       `<label class="chip"><input type="checkbox" value="${esc(a)}" checked>${esc(a)}</label>`).join("");
     autobahnen.forEach((a) => zustand.autobahnen.add(a));
 
-    const anzahl = {};
-    daten.tafeln.forEach((t) => { anzahl[t.kategorie] = (anzahl[t.kategorie] || 0) + 1; });
+    const vorhanden = new Set(daten.tafeln.map((t) => t.kategorie));
     const fk = document.getElementById("f-kategorie");
     fk.innerHTML = Object.entries(daten.kategorien)
-      .filter(([k]) => anzahl[k])
+      .filter(([k]) => vorhanden.has(k))
       .map(([k, name]) =>
-        `<label><input type="checkbox" value="${esc(k)}" checked>${esc(name)}<span class="anzahl">${anzahl[k]}</span></label>`)
+        `<label><input type="checkbox" value="${esc(k)}" checked>${esc(name)}<span class="anzahl" data-kat="${esc(k)}"></span></label>`)
       .join("");
     Object.keys(daten.kategorien).forEach((k) => zustand.kategorien.add(k));
 
